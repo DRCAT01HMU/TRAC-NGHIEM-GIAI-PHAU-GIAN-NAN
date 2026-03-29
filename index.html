@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRẮC NGHIỆM GIẢI PHẪU GIAN NÃO</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f1f1; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #22d3ee; border-radius: 10px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #0891b2; }
+        .option-transition { transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect, useRef } = React;
+
+        const rawQuizData = `
+CÂU HỎI TRẮC NGHIỆM GIẢI PHẪU GIAN NÃO
+TEAMDRCAT
+Tài liệu được biên soạn dựa trên kiến thức chuẩn Y HÀ NỘI
+ 
+Phần I: Tổng quan về Gian não
+Câu 1. Gian não cùng với cấu trúc nào sau đây tạo nên não trước ?
+A. Trung não 
+B. Cầu não 
+C. Đoan não 
+D. Hành não 
+Đáp án: C
+Giải thích: Gian não và đoan não cùng nhau tạo nên não trước. Đoan não phát triển thành hai bán cầu đại não, vây quanh gian não, vốn tạo nên phần lõi trung tâm. Các lựa chọn khác là các phần của thân não (trung não, cầu não, hành não) và không thuộc não trước.
+Câu 2. Cấu trúc nào sau đây là một trong bốn phần chính của gian não?
+A. Vùng trên đồi 
+B. Hồi hải mã 
+C. Nhân đuôi 
+D. Thể chai 
+Đáp án: A
+Giải thích: Gian não được chia thành bốn phần chính: đồi thị, vùng trên đồi thị, vùng hạ đồi thị và vùng dưới đồi thị. Hồi hải mã và nhân đuôi là các cấu trúc thuộc đoan não, trong khi thể chai là một mép liên bán cầu lớn cũng thuộc đoan não.
+Câu 3. Trên mặt bụng của não, phần duy nhất của gian não có thể nhìn thấy được từ bên ngoài là một vùng chứa các cấu trúc của:
+A. Đồi thị 
+B. Vùng dưới đồi thị 
+C. Vùng trên đồi thị 
+D. Vùng hạ đồi thị 
+Đáp án: D
+Giải thích: Hầu như toàn bộ gian não bị hai bán cầu đại não vây quanh, do đó không thể nhìn thấy từ bên ngoài. Tuy nhiên, mặt bụng của gian não là một ngoại lệ, nơi các cấu trúc của vùng hạ đồi thị lộ ra. Vùng này được giới hạn bởi giao thoa thị giác ở trước và các dải thị giác ở hai bên.
+Câu 4. Giới hạn giữa gian não và trung não trên mặt cắt dọc giữa được xác định bởi một đường thẳng đi qua mép sau và điểm nào sau đây?
+A. Giao thoa thị giác
+B. Lỗ gian não thất
+C. Điểm nằm ngay sau thể vú
+D. Mép trước
+Đáp án: C
+Giải thích: Ranh giới giữa gian não và trung não được xác định một cách chính xác trên mặt cắt dọc giữa. Đường ranh giới này là một đường thẳng tưởng tượng đi qua mép sau và một điểm nằm ngay phía sau thể vú. Các mốc giải phẫu khác như giao thoa thị giác và lỗ gian não thất được dùng để xác định giới hạn giữa gian não và đoan não.
+Câu 5. Mặt ngoài của gian não tiếp giáp trực tiếp với cấu trúc nào sau đây của đoan não?
+A. Vách trong suốt
+B. Trụ sau của bao trong
+C. Thùy đảo
+D. Sừng Amon
+Đáp án: B
+Giải thích: Mặt ngoài của gian não có mối liên quan giải phẫu quan trọng với trụ sau của bao trong. Ngoài ra, nó còn tiếp giáp với thân và đuôi của nhân đuôi. Mối liên quan này có ý nghĩa lâm sàng to lớn, vì các tổn thương mạch máu ở đồi thị có thể dễ dàng ảnh hưởng đến các sợi vận động và cảm giác đi trong bao trong, gây ra các hội chứng kết hợp.
+ 
+Phần II: Đồi thị 
+Mục 2.: Hình thể và Cấu trúc chung
+Câu 6. Đồi thị là phần lớn nhất của gian não. Mặt trên của nó tham gia tạo nên cấu trúc nào?
+A. Trần của não thất ba
+B. Sàn của phần trung tâm não thất bên
+C. Thành bên của não thất bốn
+D. Mái của cống trung não
+Đáp án: B
+Giải thích: Mặt trên của đồi thị trải rộng và tạo nên sàn của phần trung tâm của não thất bên. Mặt trong của đồi thị mới tạo nên phần trên của thành bên não thất ba. Não thất bốn và cống trung não nằm ở vị trí thấp hơn, thuộc vùng thân não.
+Câu 7. Cấu trúc nào sau đây nằm dọc chỗ tiếp nối giữa mặt trên đồi thị và nhân đuôi?
+A. Vân tủy đồi thị 
+B. Dính gian đồi thị 
+C. Lá tủy trong 
+D. Vân tận và tĩnh mạch đồi vân
+Đáp án: D
+Giải thích: Chỗ tiếp nối giữa đồi thị và nhân đuôi ở phía ngoài là một rãnh quan trọng. Dọc theo rãnh này có hai cấu trúc là vân tận và tĩnh mạch đồi vân. Vân tủy đồi thị nằm ở bờ trong của mặt trên đồi thị. Dính gian đồi thị nối hai đồi thị ở mặt trong. Lá tủy trong là cấu trúc bên trong đồi thị.
+Câu 8. Ở khoảng 80% số não người, mặt trong của hai đồi thị dính với nhau qua cấu trúc nào?
+A. Mép trước
+B. Mép sau
+C. Dính gian đồi thị
+D. Thể chai
+Đáp án: C
+Giải thích: Mặt trong của đồi thị tạo nên phần trên của thành bên não thất ba. Ở phần lớn các cá thể (khoảng 80%), hai mặt trong này dính với nhau qua một cầu chất xám gọi là dính gian đồi thị. Cấu trúc này không chứa các sợi mép thực sự và có thể bị cắt qua mà không gây ra triệu chứng rõ rệt.
+Câu 9. Phần phình to ở phía sau của đồi thị, nằm trên trung não, được gọi là gì?
+A. Củ trước
+B. Thể gối bên
+C. Đồi chẩm 
+D. Thể gối trong
+Đáp án: C
+Giải thích: Đầu sau của đồi thị phình to ra và nằm chồm lên các gò của trung não. Phần phình to này được gọi là đồi chẩm. Các thể gối bên và trong nằm ở phía dưới ngoài của đồi chẩm. Củ trước là một lồi nhỏ ở đầu trước của đồi thị.
+Câu 10. Thể gối bên và thể gối trong cùng nhau được gọi chung là vùng nào?
+A. Vùng đồi thị chuyển tiếp hay vùng sau đồi thị 
+B. Vùng đồi thị lưng 
+C. Vùng đồi thị bụng
+D. Vùng trên đồi 
+Đáp án: A
+Giải thích: Hai thể gối, bên và trong, là các nhân chuyển tiếp quan trọng cho đường thị giác và thính giác. Chúng được coi là một phần riêng biệt của đồi thị, nằm ở phía sau, và được gọi chung là vùng đồi thị chuyển tiếp hay vùng sau đồi thị. Đồi thị lưng là tên gọi khác của chính đồi thị, còn đồi thị bụng là tên gọi khác của vùng dưới đồi thị.
+Câu 11. Về mặt hình thể trong, cấu trúc nào có hình chữ Y chia khối nhân chính của đồi thị thành ba phần (trước, giữa, bên)?
+A. Lá tủy ngoài 
+B. Lá tủy trong 
+C. Dải tủy đồi thị
+D. Bó vú-đồi thị 
+Đáp án: B
+Giải thích: Bên trong đồi thị, có một dải chất trắng hình chữ Y gọi là lá tủy trong. Cấu trúc này chia khối nhân chính của đồi thị thành ba phần: phần trước (nằm giữa hai nhánh của chữ Y), phần giữa (nằm phía trong), và phần bên (nằm phía ngoài). Lá tủy ngoài ngăn cách khối nhân chính với nhân lưới ở mặt ngoài.
+Câu 12. Nhân lưới của đồi thị có vị trí đặc biệt như thế nào?
+A. Nằm trong lá tủy trong
+B. Nằm ở phần trước của đồi thị
+C. Tạo thành một lớp mỏng bao phủ mặt ngoài khối nhân chính
+D. Nằm ở đồi chẩm
+Đáp án: C
+Giải thích: Nhân lưới là một nhân độc đáo của đồi thị. Nó không phải là một phần của khối nhân chính mà tạo thành một lớp chất xám mỏng, giống như một cái vỏ, bao phủ mặt ngoài của khối nhân chính. Nó được ngăn cách với khối nhân chính bởi lá tủy ngoài. Chức năng của nó là điều hòa ức chế sự dẫn truyền từ đồi thị lên vỏ não.
+Câu 13. Mặt ngoài của đồi thị, nơi có nhân lưới, tiếp giáp với cấu trúc nào có chứa các sợi vận động và cảm giác chính?
+A. Não thất ba
+B. Hồi đai
+C. Bao trong
+D. Cầu não
+Đáp án: C
+Giải thích: Mặt ngoài của đồi thị tiếp giáp trực tiếp với bao trong, cụ thể là trụ sau của bao trong. Đây là một mối quan hệ không gian cực kỳ quan trọng về mặt lâm sàng. Bao trong là một dải chất trắng dày đặc chứa các sợi chiếu đi lên (cảm giác) và đi xuống (vận động). Do đó, một tổn thương mạch máu (ví dụ, nhồi máu hoặc xuất huyết) ở vùng đồi thị bên có thể dễ dàng lan sang và chèn ép bao trong, gây ra một hội chứng lâm sàng kết hợp cả rối loạn cảm giác (do tổn thương đồi thị) và liệt nửa người (do tổn thương các sợi vận động trong bao trong).
+Câu 14. Cấu trúc nào sau đây KHÔNG phải là một phần của nhóm nhân bên đồi thị?
+A. Nhân giữa lưng 
+B. Đồi chẩm 
+C. Nhân bụng trước 
+D. Thể gối bên 
+Đáp án: A
+Giải thích: Nhóm nhân bên đồi thị là nhóm lớn nhất, được chia thành các nhân phía lưng (nhân bên lưng, nhân bên sau, đồi chẩm) và các nhân phía bụng (nhân bụng trước, nhân bụng bên, nhân bụng sau) cùng với các thể gối. Nhân giữa lưng thuộc nhóm nhân giữa của đồi thị, không thuộc nhóm nhân bên.
+Câu 15. Lỗ gian não thất (lỗ Monro) được giới hạn phía sau bởi cấu trúc nào của đồi thị?
+A. Đồi chẩm
+B. Đầu trước đồi thị
+C. Thể gối trong
+D. Dính gian đồi thị
+Đáp án: B
+Giải thích: Lỗ gian não thất là đường thông giữa não thất bên và não thất ba. Đầu trước của đồi thị, nơi có củ trước, tạo nên giới hạn sau của lỗ này. Cột của vòm não tạo nên giới hạn trước.
+Mục 2.2: Các nhân Đồi thị - Tiếp nối và Chức năng
+Câu 16. Nhân nào của đồi thị là trạm chuyển tiếp chính cho các tín hiệu thính giác từ gò dưới lên vỏ thính giác thứ nhất?
+A. Thể gối bên (LGN)
+B. Thể gối trong (MGN)
+C. Nhân bụng sau bên (VPL)
+D. Nhân bụng sau giữa (VPM)
+Đáp án: B
+Giải thích: Thể gối trong là nhân chuyên biệt cho việc chuyển tiếp thông tin thính giác. Nó nhận các sợi đến từ gò dưới của trung não và phóng chiếu lên vỏ thính giác thứ nhất ở các hồi thái dương ngang (hồi Heschl). Thể gối bên chuyển tiếp thị giác. Các nhân VPL và VPM chuyển tiếp cảm giác thân thể.
+Câu 17. Một bệnh nhân bị mất cảm giác thân thể (đau, nhiệt, sờ, cảm giác sâu) ở nửa người bên trái (thân và chi). Tổn thương có khả năng nằm ở nhân nào của đồi thị phải?
+A. Nhân bụng sau bên (VPL)
+B. Nhân bụng sau giữa (VPM)
+C. Thể gối bên (LGN)
+D. Nhân bụng bên (VL)
+Đáp án: A
+Giải thích: Nhân bụng sau bên (VPL) là trạm dừng cuối cùng trước vỏ não cho các đường dẫn truyền cảm giác thân thể từ cổ, thân và các chi bên đối diện. Nó nhận thông tin từ nhân thon và nhân chêm (qua liềm giữa) và từ các đường tủy-đồi thị. Do đó, tổn thương nhân VPL bên phải sẽ gây mất cảm giác ở nửa người bên trái. Nhân VPM đảm nhận cảm giác cho vùng đầu mặt.
+Câu 18. Nhân giữa lưng (MD) của đồi thị có vai trò quan trọng trong chức năng nào sau đây, thông qua kết nối với vỏ trước trán?
+A. Chuyển tiếp thị giác
+B. Điều hòa vận động
+C. Trí nhớ
+D. Đáp ứng hành vi, dự đoán và thúc đẩy
+Đáp án: D
+Giải thích: Nhân giữa lưng (MD) có các kết nối hai chiều rộng rãi với vỏ não trước trán. Chức năng của nó liên quan đến các quá trình nhận thức bậc cao, bao gồm việc hình thành các đáp ứng hành vi dựa trên sự dự đoán và các động cơ thúc đẩy. Tổn thương nhân này hoặc các đường nối của nó có thể gây ra các triệu chứng giống như sau phẫu thuật cắt bỏ thùy trán, bao gồm thay đổi nhân cách, mất khả năng phán đoán và thờ ơ.
+Câu 19. Các nhân trước của đồi thị là một phần quan trọng của vòng Papez, liên quan đến chức năng nào?
+A. Trí nhớ
+B. Thính giác
+C. Vị giác
+D. Kiểm soát vận động
+Đáp án: A
+Giải thích: Các nhân trước của đồi thị nhận đầu vào chính từ thể vú qua dải vú-đồi thị và phóng chiếu lên hồi đai. Mạch này (hải mã -> thể vú -> nhân trước đồi thị -> hồi đai -> hải mã) được gọi là vòng Papez, có vai trò cốt lõi trong việc củng cố và truy xuất trí nhớ, đặc biệt là trí nhớ sự kiện.
+Câu 20. Nhân nào của đồi thị nhận thông tin từ tiểu não đối bên và phóng chiếu lên vỏ vận động thứ nhất để điều hòa các lệnh vận động?
+A. Nhân bụng trước (VA)
+B. Phần sau của nhân bụng bên (VLp)
+C. Phần trước của nhân bụng bên (VLa)
+D. Nhân bụng sau bên (VPL)
+Đáp án: B
+Giải thích: Phần sau của nhân bụng bên (VLp) là đích đến chính của các sợi từ các nhân tiểu não sâu bên đối diện (đi qua cuống tiểu não trên). Từ đây, thông tin được chuyển tiếp lên diện vỏ vận động thứ nhất (hồi trước trung tâm), cho phép tiểu não điều chỉnh và phối hợp các lệnh vận động được gửi đến các nơron vận động ở tủy sống. Điều này thể hiện vai trò của đồi thị như một trạm tích hợp không chỉ cho cảm giác mà còn cho cả hệ thống vận động.
+Câu 21. Các nhân nội lá của đồi thị có chức năng chính là gì?
+A. Chuyển tiếp tín hiệu vị giác
+B. Điều hòa ức chế hoạt động đồi thị
+C. Kích thích vỏ đại não, duy trì trạng thái thức tỉnh
+D. Phiên giải tín hiệu thị giác phức tạp
+Đáp án: C
+Giải thích: Các nhân nội lá, nằm bên trong lá tủy trong, là một phần của hệ thống lưới hoạt hóa hướng lên. Chúng nhận đầu vào từ nhiều nguồn, bao gồm cấu tạo lưới ở thân não, và phóng chiếu một cách lan tỏa lên vỏ đại não, đặc biệt là các thùy trán và đỉnh. Chức năng chính của chúng là duy trì sự tỉnh táo và kích thích vỏ não khi có các kích thích quan trọng, đóng vai trò trong ý thức và sự chú ý.
+Câu 22. Nhân nào của đồi thị nhận thông tin từ cầu nhạt và tham gia vào việc lập kế hoạch vận động?
+A. Nhân bụng sau giữa (VPM)
+B. Đồi chẩm 
+C. Nhân bụng trước (VA) và phần trước của nhân bụng bên (VLa)
+D. Các nhân trước 
+Đáp án: C
+Giải thích: Các hạch nền, đặc biệt là cầu nhạt, ảnh hưởng đến hoạt động vận động thông qua một vòng lặp qua đồi thị. Cầu nhạt (phần trong) gửi các sợi ức chế đến nhân bụng trước (VA) và phần trước của nhân bụng bên (VLa). Các nhân này sau đó phóng chiếu đến các vùng vỏ tiền vận động và vận động bổ sung. Vòng lặp này rất quan trọng cho việc khởi đầu, lựa chọn và lập kế hoạch các chương trình vận động phức tạp.
+Câu 23. Đồi chẩm là nhân lớn nhất của đồi thị, có vai trò chính trong việc:
+A. Chuyển tiếp cảm giác đau và nhiệt độ
+B. Phiên giải tín hiệu thị giác và các tín hiệu cảm giác khác để hình thành đáp ứng phức tạp
+C. Điều hòa chu kỳ ngủ-thức
+D. Chuyển tiếp tín hiệu thính giác
+Đáp án: B
+Giải thích: Đồi chẩm là một nhân liên hợp bậc cao. Nó có các kết nối hai chiều rộng rãi với các vùng vỏ liên hợp ở thùy đỉnh, thái dương và chẩm. Nó nhận đầu vào từ các đường thị giác (gò trên, vỏ thị giác) và các hệ thống cảm giác khác, và chức năng của nó là tích hợp, phiên giải các thông tin này để định hướng sự chú ý và hình thành các đáp ứng hành vi phức tạp.
+Câu 24. Chức năng của nhân lưới của đồi thị là gì?
+A. Phóng chiếu kích thích lan tỏa lên vỏ não
+B. Điều hòa ức chế sự dẫn truyền đồi thị - vỏ
+C. Chuyển tiếp thông tin từ hệ viền
+D. Nhận cảm giác từ vùng mặt
+Đáp án: B
+Giải thích: Nhân lưới là một cấu trúc độc đáo vì nó không phóng chiếu lên vỏ não. Thay vào đó, nó nhận các nhánh bên từ cả sợi đồi thị-vỏ và vỏ-đồi thị đi qua nó. Các nơron của nhân lưới là nơron ức chế (sử dụng GABA), và chúng gửi sợi trục của mình trở lại các nhân đồi thị khác. Do đó, nó hoạt động như một "cổng kiểm soát", điều hòa và lọc luồng thông tin đi từ đồi thị lên vỏ não, giúp tập trung sự chú ý và ngăn chặn các tín hiệu không liên quan.
+Câu 25. Tổn thương thể gối bên (LGN) sẽ dẫn đến khiếm khuyết nào sau đây?
+A. Mất thính giác
+B. Mất vị giác
+C. Mất khứu giác
+D. Mất thị trường ở phía đối diện (bán manh đồng danh)
+Đáp án: D
+Giải thích: Thể gối bên (LGN) là trạm chuyển tiếp bắt buộc cho hầu hết thông tin thị giác từ võng mạc đến vỏ thị giác thứ nhất. Mỗi LGN nhận thông tin từ thị trường bên đối diện (ví dụ, LGN phải nhận thông tin từ thị trường trái, bao gồm sợi từ võng mạc mũi mắt trái và võng mạc thái dương mắt phải). Do đó, một tổn thương ở LGN sẽ gây ra mất thị lực ở nửa thị trường đối diện ở cả hai mắt, một tình trạng gọi là bán manh đồng danh đối bên.
+Câu 26. Cảm giác thân thể từ vùng đầu, mặt, miệng và hầu họng được chuyển tiếp tại nhân nào của đồi thị?
+A. Nhân bụng sau bên (VPL)
+B. Nhân bụng sau giữa (VPM)
+C. Nhân bên lưng (LD)
+D. Nhân giữa lưng (MD)
+Đáp án: B
+Giải thích: Trong khi nhân VPL nhận cảm giác từ thân và chi, nhân bụng sau giữa (VPM) chuyên biệt cho cảm giác từ vùng đầu mặt. Nó nhận các sợi từ các nhân cảm giác của thần kinh sinh ba (V) bên đối diện (qua dải sinh ba-đồi thị) và chuyển tiếp thông tin này lên vùng đại diện cho mặt ở vỏ cảm giác thân thể thứ nhất (hồi sau trung tâm).
+Câu 27. Nhân nào sau đây của đồi thị nhận đầu vào từ cấu tạo hải mã và phóng chiếu đến hồi đai, liên quan đến trí nhớ và cảm xúc?
+A. Nhân bụng trước (VA)
+B. Nhân bên sau (LP)
+C. Nhân bên lưng (LD)
+D. Nhân bụng sau bên (VPL)
+Đáp án: C
+Giải thích: Nhân bên lưng (LD) có các kết nối tương tự như các nhân trước, là một phần của hệ thống viền. Nó nhận đầu vào từ cấu tạo hải mã và phóng chiếu chủ yếu đến hồi đai. Do đó, nó cũng tham gia vào các chức năng trí nhớ và cảm xúc. Nó cũng nhận thông tin thị giác và tham gia vào việc phiên giải các tín hiệu này.
+Câu 28. Nguồn cấp sợi đến chính cho các nhân đường giữa của đồi thị là gì?
+A. Tiểu não và cầu nhạt
+B. Võng mạc và gò trên
+C. Amygdala và vùng hạ đồi thị
+D. Nhân thon và nhân chêm
+Đáp án: C
+Giải thích: Các nhân đường giữa, nằm sát thành não thất ba, có mối liên hệ chặt chẽ với hệ viền và hệ thần kinh tự chủ. Chúng nhận các sợi đến chủ yếu từ phức hợp hạnh nhân và vùng hạ đồi thị. Các sợi đi của chúng đến cấu tạo hải mã và hồi cạnh hải mã, cho thấy vai trò của chúng trong việc điều hòa hành vi, cảm xúc và các đáp ứng tạng.
+Câu 29. Nhân bên sau (LP) của đồi thị nhận đầu vào từ gò trên và phóng chiếu đến vỏ liên hợp đỉnh, thái dương và chẩm. Chức năng của nó là gì?
+A. Chuyển tiếp cảm giác đau
+B. Điều hòa giấc ngủ
+C. Phiên giải tín hiệu thị giác và cảm giác khác để hình thành đáp ứng hành vi
+D. Chuyển tiếp tín hiệu vị giác
+Đáp án: C
+Giải thích: Tương tự như đồi chẩm mà nó nằm cạnh, nhân bên sau (LP) là một nhân liên hợp. Nó nhận thông tin thị giác từ gò trên và tích hợp nó với các thông tin cảm giác khác. Bằng cách phóng chiếu đến các vùng vỏ liên hợp rộng lớn, nó giúp phiên giải các tín hiệu phức tạp và công thức hóa các đáp ứng hành vi phù hợp.
+Câu 30. Hệ thống cảm giác nào là duy nhất KHÔNG có đường chuyển tiếp qua đồi thị trước khi lên vỏ đại não?
+A. Thính giác
+B. Thị giác
+C. Vị giác
+D. Khứu giác
+Đáp án: D
+Giải thích: Đồi thị được coi là "trạm trung chuyển" cho tất cả các thông tin cảm giác và giác quan đi lên vỏ não, với một ngoại lệ duy nhất là khứu giác. Các đường dẫn truyền khứu giác đi trực tiếp từ hành khứu đến các vùng vỏ khứu giác nguyên phát ở thùy thái dương mà không cần đi qua một nhân chuyển tiếp chuyên biệt ở đồi thị.
+Câu 31. Nhân nào của đồi thị có chức năng "trù tính các lệnh để gửi tới các nơron vận động" thông qua kết nối với các diện vỏ tiền vận động?
+A. Phần sau của nhân bụng bên (VLp)
+B. Phần trước của nhân bụng bên (VLa)
+C. Nhân bụng sau bên (VPL)
+D. Thể gối trong (MGN)
+Đáp án: B
+Giải thích: Phần trước của nhân bụng bên (VLa) nhận đầu vào từ cầu nhạt (một phần của hạch nền). Sau đó, nó phóng chiếu đến các diện vỏ tiền vận động và vận động bổ sung. Chức năng của nó được mô tả là "trù tính các lệnh để gửi tới các nơron vận động", nghĩa là nó tham gia vào giai đoạn lập kế hoạch và chuẩn bị cho một cử động, trước khi lệnh cuối cùng được gửi đi từ vỏ vận động thứ nhất.
+Câu 32. Các sợi từ nhân thon và nhân chêm đối bên (mang thông tin cảm giác sâu và sờ tinh) tận cùng ở nhân nào của đồi thị?
+A. Nhân bụng sau giữa (VPM)
+B. Nhân bụng sau bên (VPL)
+C. Nhân bụng bên (VL)
+D. Nhân bụng trước (VA)
+Đáp án: B
+Giải thích: Các sợi từ nhân thon và nhân chêm tạo thành liềm giữa, một bó sợi lớn mang thông tin về cảm giác bản thể và sờ tinh vi từ nửa thân đối diện. Bó sợi này đi lên qua thân não và tận cùng một cách có tổ chức tại nhân bụng sau bên (VPL) của đồi thị.
+Câu 33. Nhân nào của đồi thị nhận các nhánh bên từ các sợi trục đồi thị-vỏ và vỏ-đồi thị, và chỉ phóng chiếu trở lại các nhân đồi thị khác?
+A. Các nhân nội lá
+B. Nhân lưới
+C. Các nhân đường giữa
+D. Đồi chẩm
+Đáp án: B
+Giải thích: Đây là một đặc điểm giải phẫu và chức năng độc nhất của nhân lưới. Nó tạo thành một "vỏ" bao quanh đồi thị và hoạt động như một bộ điều biến. Nó "lắng nghe" các cuộc trao đổi giữa đồi thị và vỏ não (thông qua các nhánh bên) và sau đó gửi các tín hiệu ức chế (GABAergic) trở lại các nhân đồi thị để điều chỉnh hoạt động của chúng. Điều này cho phép nó kiểm soát luồng thông tin nào được phép đi lên vỏ não.
+Câu 34. Sự điều hòa của tiểu não đối với các lệnh vận động được thực hiện thông qua vòng lặp nào sau đây?
+A. Tiểu não -> Nhân đỏ -> Vỏ vận động
+B. Tiểu não -> Nhân VPL -> Vỏ cảm giác
+C. Tiểu não -> Nhân VLp -> Vỏ vận động thứ nhất
+D. Tiểu não -> Nhân VA -> Vỏ tiền vận động
+Đáp án: C
+Giải thích: Tiểu não thực hiện vai trò điều phối và hiệu chỉnh vận động bằng cách gửi thông tin đến vỏ não vận động thông qua đồi thị. Cụ thể, các nhân tiểu não sâu phóng chiếu đến phần sau của nhân bụng bên (VLp) của đồi thị đối bên. Nhân VLp sau đó chuyển tiếp tín hiệu này đến diện vỏ vận động thứ nhất (hồi trước trung tâm). Vòng lặp này cho phép tiểu não so sánh ý định vận động với kết quả thực tế và gửi các tín hiệu sửa lỗi để làm cho chuyển động trở nên trơn tru và chính xác.
+Câu 35. Đích đến của các sợi đi từ nhân bụng sau giữa (VPM) là vùng nào của vỏ não?
+A. Vỏ thị giác thứ nhất
+B. Vỏ thính giác thứ nhất
+C. Vùng đại diện cho đầu mặt ở diện vỏ cảm giác thân thể thứ nhất
+D. Hồi đai
+Đáp án: C
+Giải thích: Nhân bụng sau giữa (VPM) nhận thông tin cảm giác (sờ, đau, nhiệt, vị giác) từ vùng đầu, mặt, miệng và hầu họng qua các dây thần kinh sọ, chủ yếu là thần kinh sinh ba. Nó sau đó phóng chiếu thông tin này một cách chính xác đến phần dưới cùng của hồi sau trung tâm (vỏ cảm giác thân thể thứ nhất), nơi có bản đồ đại diện cho vùng đầu mặt.
+Mục 2.3: Case lâm sàng liên quan đến Đồi thị
+Câu 36. Một bệnh nhân 70 tuổi nhập viện vì đột quỵ. Sau giai đoạn cấp, bệnh nhân than phiền về cảm giác đau rát, bỏng buốt dữ dội và khó chịu ở toàn bộ nửa người bên trái, được kích hoạt bởi những va chạm nhẹ nhất như quần áo chạm vào da. Bệnh nhân cũng có giảm cảm giác ở vùng này. Hội chứng đau này rất có thể do tổn thương nhân nào của đồi thị phải?
+A. Nhân giữa lưng (MD)
+B. Các nhân trước 
+C. Nhân bụng sau (VP - bao gồm VPL và VPM)
+D. Thể gối trong (MGN)
+Đáp án: C
+Giải thích: Tình trạng này được gọi là hội chứng đau đồi thị (hay hội chứng Dejerine-Roussy). Nó xảy ra sau một tổn thương (thường là do đột quỵ) ở các nhân chuyển tiếp cảm giác của đồi thị, cụ thể là phức hợp nhân bụng sau (VP), bao gồm cả VPL (cho thân/chi) và VPM (cho mặt). Ban đầu, bệnh nhân có thể bị mất cảm giác ở nửa người đối diện. Sau đó, khi các đường dẫn truyền bị tổn thương cố gắng tự tổ chức lại, chúng có thể tạo ra một trạng thái quá mẫn, gây ra cảm giác đau dữ dội, tự phát và khó điều trị (đau trung ương).
+Câu 37. Một bệnh nhân nam 55 tuổi, nghiện rượu mãn tính, được đưa đến phòng cấp cứu trong tình trạng lú lẫn. Khám thần kinh phát hiện bệnh nhân không thể hình thành ký ức mới (mất trí nhớ trước sự kiện - anterograde amnesia) và có xu hướng bịa chuyện để lấp đầy khoảng trống trí nhớ. Tổn thương trong hội chứng Korsakoff này thường liên quan đến thể vú và nhân đồi thị nào mà nó phóng chiếu tới?
+A. Nhân bụng bên (VL)
+B. Các nhân trước 
+C. Đồi chẩm 
+D. Các nhân nội lá 
+Đáp án: B
+Giải thích: Hội chứng Wernicke-Korsakoff là một rối loạn thần kinh do thiếu hụt thiamine (vitamin B1), thường thấy ở người nghiện rượu. Giai đoạn Korsakoff đặc trưng bởi chứng hay quên nghiêm trọng. Về mặt giải phẫu bệnh, tổn thương tập trung vào các cấu trúc của vòng Papez, bao gồm thể vú ở vùng hạ đồi và đích chiếu của nó là các nhân trước của đồi thị. Sự gián đoạn của dải vú-đồi thị và hoạt động của các nhân trước làm suy giảm nghiêm trọng khả năng hình thành trí nhớ mới, trong khi trí nhớ dài hạn có thể vẫn còn tương đối nguyên vẹn.
+Câu 38. Một bệnh nhân sau chấn thương sọ não được chụp MRI. Hình ảnh cho thấy một tổn thương khu trú nhỏ ở thể gối bên (LGN) bên trái. Triệu chứng lâm sàng nào sau đây được dự đoán sẽ xuất hiện ở bệnh nhân này?
+A. Mù hoàn toàn mắt trái
+B. Mù hoàn toàn mắt phải
+C. Mất thị trường phía bên phải ở cả hai mắt (bán manh đồng danh phải)
+D. Mất thị trường phía thái dương ở cả hai mắt (bán manh thái dương hai bên)
+Đáp án: C
+Giải thích: Thể gối bên (LGN) bên trái nhận các sợi trục từ võng mạc thái dương của mắt trái và võng mạc mũi của mắt phải. Cả hai nhóm sợi này đều mang thông tin từ thị trường bên phải. Do đó, một tổn thương phá hủy LGN bên trái sẽ làm gián đoạn toàn bộ luồng thông tin từ thị trường phải trước khi nó đến vỏ thị giác. Kết quả là bệnh nhân sẽ bị mù ở nửa thị trường bên phải của cả hai mắt, được gọi là bán manh đồng danh phải.
+Câu 39. Một bệnh nhân có các cử động không phối hợp, run khi thực hiện các động tác có chủ ý (run ý định) ở các chi bên phải. MRI não cho thấy không có tổn thương ở tiểu não. Tuy nhiên, có một tổn thương nhỏ ở đồi thị bên trái. Nhân nào của đồi thị có khả năng bị ảnh hưởng, làm gián đoạn vòng lặp điều hòa vận động của tiểu não?
+A. Nhân bụng sau bên (VPL)
+B. Nhân giữa lưng (MD)
+C. Phần sau của nhân bụng bên (VLp)
+D. Nhân lưới 
+Đáp án: C
+Giải thích: Các triệu chứng của bệnh nhân (run ý định, thất điều) là đặc trưng của tổn thương tiểu não hoặc các đường dẫn truyền của nó. Tiểu não điều hòa vận động bằng cách gửi tín hiệu đến vỏ vận động thông qua đồi thị. Cụ thể, các sợi từ tiểu não trái bắt chéo và đi đến đồi thị phải, trong khi các sợi từ tiểu não phải bắt chéo và đi đến đồi thị trái. Đích đến của các sợi này là phần sau của nhân bụng bên (VLp). Một tổn thương ở nhân VLp bên trái sẽ làm gián đoạn luồng thông tin điều chỉnh từ tiểu não phải đến vỏ vận động trái, gây ra các triệu chứng giống như tổn thương tiểu não ở bên phải của cơ thể.
+Câu 40. Một bệnh nhân bị hôn mê sâu sau một tổn thương não lan tỏa. Hệ thống nào chịu trách nhiệm duy trì trạng thái thức tỉnh, có một trạm chuyển tiếp quan trọng tại các nhân nội lá của đồi thị, có khả năng đã bị tổn thương?
+A. Hệ thống viền
+B. Hệ thống hoạt hóa lưới hướng lên (ARAS)
+C. Hệ thống vận động ngoài bó tháp
+D. Đường dẫn truyền thị giác
+Đáp án: B
+Giải thích: Trạng thái thức tỉnh và ý thức được duy trì bởi hệ thống hoạt hóa lưới hướng lên (ARAS), một mạng lưới nơron phức tạp bắt nguồn từ cấu tạo lưới của thân não. Hệ thống này có hai nhánh chính đi lên vỏ não. Một nhánh đi qua các nhân nội lá của đồi thị, từ đó phóng chiếu lan tỏa ra khắp vỏ não để "kích hoạt" nó. Tổn thương ARAS ở thân não hoặc ở các nhân nội lá của đồi thị có thể dẫn đến suy giảm ý thức, từ lơ mơ, sững sờ đến hôn mê.
+ 
+Phần III: Vùng dưới đồi thị 
+Câu 41. Vùng dưới đồi thị nằm ở vị trí nào so với đồi thị?
+A. Trên và sau đồi thị
+B. Dưới đồi thị, giữa đồi thị và trung脑
+C. Trước đồi thị
+D. Trong đồi thị
+Đáp án: B
+Giải thích: Vùng dưới đồi thị nằm ngay bên dưới đồi thị. Nó là một vùng chuyển tiếp, kẹp giữa đồi thị ở trên và trung não ở dưới. Vị trí này giải thích tại sao nó chứa các bó sợi đi lên (cảm giác) và các phần mở rộng của các nhân trung não.
+Câu 42. Cấu trúc nào sau đây KHÔNG phải là một thành phần được tìm thấy trong vùng dưới đồi thị?
+A. Các dải cảm giác như liềm giữa
+B. Các phần mở rộng của chất đen và nhân đỏ
+C. Nhân dưới đồi thị
+D. Các nhân thể vú
+Đáp án: D
+Giải thích: Vùng dưới đồi thị là một khu vực phức tạp chứa nhiều cấu trúc đi qua hoặc nằm trong nó. Chúng bao gồm các dải cảm giác đi lên đồi thị (liềm giữa, dải tủy-đồi thị), các phần trên của các nhân trung não (chất đen, nhân đỏ), và nhân quan trọng nhất của nó là nhân dưới đồi thị. Các nhân thể vú là một phần của vùng hạ đồi thị, không phải vùng dưới đồi thị.
+Câu 43. Nhân dưới đồi thị có tiếp nối qua lại hai chiều với cấu trúc nào của hạch nền?
+A. Nhân đuôi
+B. Cầu nhạt 
+C. Nhân trước tường
+D. Hạnh nhân 
+Đáp án: B
+Giải thích: Nhân dưới đồi thị là một thành phần quan trọng của các vòng lặp vận động của hạch nền. Nó có một mối liên kết hai chiều, mạnh mẽ và quan trọng về mặt chức năng với cầu nhạt. Các sợi nối giữa hai cấu trúc này tạo thành bó dưới đồi thị, chạy cắt ngang qua bao trong.
+Câu 44. Tổn thương nhân dưới đồi thị do tắc mạch tại chỗ thường gây ra rối loạn vận động nào ở nửa cơ thể bên đối diện?
+A. Bệnh Parkinson (run khi nghỉ, cứng đờ, vận động chậm)
+B. Múa giật 
+C. Chứng múa vung nửa người 
+D. Loạn trương lực 
+Đáp án: C
+Giải thích: Đây là một mối tương quan lâm sàng-giải phẫu kinh điển. Nhân dưới đồi thị bình thường có vai trò kích thích phần trong của cầu nhạt, qua đó góp phần ức chế các cử động không mong muốn (là một phần của "đường gián tiếp"). Khi nhân dưới đồi thị bị tổn thương (thường do một ổ nhồi máu nhỏ), sự kích thích này lên cầu nhạt bị mất đi. Điều này dẫn đến giảm ức chế lên đồi thị, gây ra sự "giải phóng" các cử động không tự chủ. Các cử động này có đặc điểm là mạnh, đột ngột, vung vẩy, không có mục đích ở các gốc chi của nửa người đối diện, được gọi là chứng múa vung nửa người.
+Câu 45. Một bệnh nhân 68 tuổi đột ngột xuất hiện các cử động không kiểm soát được, rất mạnh, giống như ném một vật gì đó, ở tay và chân trái. Bệnh nhân không thể ngăn cản các cử động này. Tổn thương mạch máu có khả năng cao nhất nằm ở đâu?
+A. Nhân dưới đồi thị trái
+B. Nhân dưới đồi thị phải
+C. Cầu nhạt trái
+D. Tiểu não phải
+Đáp án: B
+Giải thích: Các triệu chứng của bệnh nhân là mô tả điển hình của chứng múa vung nửa người bên trái. Do các đường vận động chính của não bộ (bao gồm cả các vòng lặp của hạch nền) đều bắt chéo, một tổn thương ở một bên bán cầu sẽ gây ra triệu chứng ở nửa người đối diện. Do đó, chứng múa vung nửa người bên trái là do tổn thương nhân dưới đồi thị bên phải.
+Câu 46. Vùng bất định là phần mở rộng của cấu trúc nào vào vùng dưới đồi?
+A. Cầu tạo lưới trung não
+B. Nhân đỏ
+C. Chất đen
+D. Vùng mái trung não
+Đáp án: A
+Giải thích: Vùng bất định là một dải chất xám nằm trong vùng dưới đồi, kẹp giữa bó bèo và bó đồi thị. Nó được xem là phần mở rộng lên trên của cấu tạo lưới trung não. Chức năng của nó chưa được hiểu đầy đủ nhưng được cho là có liên quan đến nhiều quá trình, bao gồm vận động, chú ý và cảm giác đau.
+Câu 47. Bó đồi thị nằm trong vùng dưới đồi được tạo thành bởi sự hợp lại của các sợi nào?
+A. Sợi vỏ-đồi thị và sợi đồi thị-vỏ
+B. Sợi nhạt-đồi thị và sợi tiểu não-đồi thị
+C. Sợi tủy-đồi thị và sợi sinh ba-đồi thị
+D. Sợi vòm và vân tận
+Đáp án: B
+Giải thích: Trước khi đi vào các nhân vận động của đồi thị (VA/VL), các sợi đến từ cầu nhạt (qua bó bèo và quai bèo) và các sợi đến từ tiểu não (qua cuống tiểu não trên) hợp lại với nhau ở vùng dưới đồi để tạo thành một bó chung gọi là bó đồi thị. Bó này sau đó đi lên để tận cùng ở các nhân VA và VL của đồi thị.
+Câu 48. Các dải cảm giác (liềm giữa, dải tủy-đồi thị, dải sinh ba-đồi thị) tỏa ra và tận cùng ở ngay dưới nhân nào của đồi thị?
+A. Nhân bụng trước (VA)
+B. Nhân bụng sau (VP)
+C. Nhân giữa lưng (MD)
+D. Đồi chẩm 
+Đáp án: B
+Giải thích: Vùng dưới đồi thị là trạm trung chuyển cuối cùng cho các dải cảm giác lớn trước khi chúng đi vào đích của mình ở đồi thị. Các dải này, mang thông tin cảm giác từ toàn bộ cơ thể và đầu mặt, tỏa ra và tận cùng ở phức hợp nhân bụng sau (VP - bao gồm VPL và VPM), là trung tâm chuyển tiếp cảm giác chính của đồi thị.
+Câu 49. Bó dưới đồi thị chứa các sợi nối giữa nhân dưới đồi thị và cầu nhạt có đặc điểm giải phẫu nào?
+A. Chạy dọc theo não thất ba
+B. Nằm hoàn toàn trong trung não
+C. Chạy cắt ngang qua bao trong
+D. Là một phần của dải thị giác
+Đáp án: C
+Giải thích: Bó dưới đồi thị là một bó sợi quan trọng kết nối hai chiều giữa nhân dưới đồi thị và cầu nhạt. Về mặt không gian, bó sợi này có một lộ trình đặc biệt là chạy cắt ngang qua các sợi dày đặc của bao trong để đến đích của nó. Điều này cho thấy sự phức tạp của các kết nối chất trắng trong vùng não sâu.
+Câu 50. Chức năng sinh lý bình thường của nhân dưới đồi thị trong vòng lặp vận động của hạch nền là gì?
+A. Ức chế trực tiếp vỏ vận động
+B. Kích thích đồi thị để tạo ra cử động
+C. Kích thích cầu nhạt, góp phần ức chế các cử động không mong muốn
+D. Nhận thông tin cảm giác từ tủy sống
+Đáp án: C
+Giải thích: Hậu quả của tổn thương nhân dưới đồi thị là chứng múa vung (một cử động quá mức), chúng ta có thể suy luận chức năng bình thường của nó. Nếu việc loại bỏ nhân dưới đồi thị gây ra cử động quá mức, thì chức năng bình thường của nó phải là ngăn chặn hoặc kìm hãm cử động. Trong mô hình kinh điển của hạch nền, nhân dưới đồi thị thực hiện điều này bằng cách gửi các tín hiệu kích thích đến phần trong của cầu nhạt (GPi). GPi sau đó gửi tín hiệu ức chế mạnh đến đồi thị. Do đó, bằng cách kích thích một cấu trúc ức chế, nhân dưới đồi thị đóng vai trò như một "phanh" trong việc kiểm soát vận động.
+ 
+Phần IV: Vùng trên đồi 
+Câu 51. Vùng trên đồi nằm ở vị trí nào so với đồi thị?
+A. Dưới và trước đồi thị
+B. Trên và sau đồi thị
+C. Ở mặt ngoài đồi thị
+D. Ở mặt trong đồi thị
+Đáp án: B
+Giải thích: Vùng trên đồi, đúng như tên gọi của nó, nằm ở vị trí trên và sau so với khối đồi thị chính. Nó tạo thành phần mái sau của gian não.
+Câu 52. Cấu trúc nào sau đây KHÔNG thuộc vùng trên đồi?
+A. Tuyến tùng 
+B. Tam giác cương 
+C. Củ xám 
+D. Mép cương 
+Đáp án: C
+Giải thích: Vùng trên đồi bao gồm một tập hợp các cấu trúc ở đường giữa và sau trên, bao gồm tuyến tùng, các nhân cương (nằm trong tam giác cương), vân tủy đồi thị, và mép cương. Củ xám là một phần của sàn não thất ba và thuộc vùng hạ đồi thị.
+Câu 53. Tuyến tùng sản xuất hormone nào có vai trò điều hòa nhịp ngày-đêm và được xem là chất chống động dục?
+A. Vasopressin
+B. Oxytocin
+C. Melatonin
+D. Prolactin
+Đáp án: C
+Giải thích: Tuyến tùng là một tuyến nội tiết, và sản phẩm chính của nó là melatonin. Việc sản xuất melatonin được điều hòa bởi chu kỳ sáng-tối (nồng độ cao vào ban đêm, thấp vào ban ngày). Hormone này có vai trò quan trọng trong việc điều hòa các mẫu giấc ngủ và các nhịp sinh học khác. Vai trò của nó như một "chất chống động dục", vì nồng độ melatonin giảm khi bắt đầu dậy thì và trong quá trình rụng trứng.
+Câu 54. Sau tuổi 16, trong tuyến tùng thường lắng đọng các muối vôi và ma nhê, tạo thành các hạt gọi là gì?
+A. Thể vú
+B. Cát não
+C. Thể Nissl
+D. Đám rối mạch mạc
+Đáp án: B
+Giải thích: Một đặc điểm của tuyến tùng là nó có xu hướng bị vôi hóa theo tuổi tác. Sự lắng đọng của muối canxi và magie sau tuổi 16 tạo thành những cấu trúc nhỏ, cản quang gọi là cát não. Đặc điểm này không có ý nghĩa bệnh lý nhưng lại rất hữu ích trong chẩn đoán hình ảnh.
+Câu 55. Trên phim chụp sọ của một người trưởng thành, việc quan sát thấy tuyến tùng bị vôi hóa lệch khỏi đường giữa có ý nghĩa lâm sàng gì?
+A. Dấu hiệu của bệnh Alzheimer
+B. Gợi ý có một tổn thương chiếm khoang trong sọ
+C. Dấu hiệu bình thường theo tuổi
+D. Gợi ý tình trạng thiếu vitamin B12
+Đáp án: B
+Giải thích: Do tuyến tùng nằm ngay ở đường giữa của não, sự vôi hóa của nó tạo ra một mốc giải phẫu tự nhiên trên phim X-quang hoặc CT. Nếu một khối u, cục máu tụ, hoặc một vùng phù nề lớn (tổn thương chiếm khoang) phát triển ở một bên bán cầu, nó sẽ đẩy các cấu trúc não, bao gồm cả tuyến tùng, sang bên đối diện. Do đó, việc thấy tuyến tùng bị lệch khỏi đường giữa là một dấu hiệu gián tiếp quan trọng, cho thấy có hiệu ứng khối trong sọ.
+Câu 56. Các nhân cương nhận các sợi đến từ vùng vách thông qua cấu trúc nào?
+A. Dải cương - gian cuống
+B. Vân tủy đồi thị
+C. Mép cương
+D. Bó giữa của não trước
+Đáp án: B
+Giải thích: Các nhân cương là một trạm chuyển tiếp quan trọng trong một mạch thần kinh của hệ viền. Chúng nhận đầu vào chính từ vùng vách (một vùng liên quan đến cảm xúc và phần thưởng) thông qua một bó sợi chạy dọc bờ trong của mặt trên đồi thị gọi là vân tủy đồi thị.
+Câu 57. Các sợi trục từ các nhân cương đi đến nhân gian cuống ở trung não tạo nên dải nào?
+A. Dải cương - gian cuống
+B. Dải vú - đồi thị
+C. Dải thị giác
+D. Vân tận
+Đáp án: A
+Giải thích: Sau khi xử lý thông tin từ vùng vách, các nhân cương gửi đầu ra chính của chúng xuống một nhân ở trung não gọi là nhân gian cuống. Bó sợi nối giữa hai cấu trúc này được gọi là dải cương - gian cuống. Mạch này (vách -> cương -> gian cuống) được cho là có vai trò trong việc điều hòa các chất dẫn truyền thần kinh như dopamine và serotonin, ảnh hưởng đến các hành vi liên quan đến phần thưởng và sự né tránh.
+Câu 58. Mép cương được tạo thành bởi các sợi của vân tủy đồi thị đi đến đâu?
+A. Các nhân cương cùng bên
+B. Các nhân cương bên đối diện
+C. Tuyến tùng
+D. Mép sau
+Đáp án: B
+Giải thích: Mép cương là một bó sợi nhỏ nằm ngay phía trên cuống tuyến tùng. Nó chứa các sợi từ vân tủy đồi thị bắt chéo đường giữa để đi đến các nhân cương ở bên đối diện. Đây là một trong các mép nhỏ của não.
+Câu 59. Vùng trên đồi còn bao gồm cả mép sau, nơi chứa các sợi trục liên quan đến chức năng nào?
+A. Phản xạ đồng tử và các cử động mắt
+B. Trí nhớ và học tập
+C. Điều hòa thân nhiệt
+D. Cảm giác đau
+Đáp án: A
+Giải thích: Mép sau là một bó sợi quan trọng nằm ngay dưới cuống tuyến tùng và trên đầu của cống trung não. Nó chứa các sợi bắt chéo liên quan đến các phản xạ mắt, đặc biệt là sự co đồng tử đồng cảm (khi chiếu sáng một mắt thì cả hai đồng tử đều co lại) và các cử động liếc dọc của mắt.
+Câu 60. Vùng (diện) trước mái với các nhân trước mái thuộc phần nào của gian não?
+A. Vùng hạ đồi thị
+B. Vùng dưới đồi thị
+C. Đồi thị
+D. Vùng trên đồi
+Đáp án: D
+Giải thích: Phân loại vùng trước mái và các nhân trước mái là một phần của vùng trên đồi. Các nhân này nằm ở vùng chuyển tiếp giữa gian não và trung não, và chúng là trung tâm phản xạ quan trọng cho phản xạ ánh sáng của đồng tử.
+Câu 61. Tuyến tùng nhận các sợi giao cảm sau hạch đến từ đâu?
+A. Hạch sao
+B. Hạch cổ trên
+C. Hạch mi
+D. Hạch gối
+Đáp án: B
+Giải thích: Việc sản xuất melatonin của tuyến tùng được điều khiển bởi hệ thần kinh giao cảm. Các nơron giao cảm trước hạch ở tủy sống ngực trên gửi sợi đến hạch cổ trên. Từ hạch cổ trên, các sợi sau hạch đi theo các mạch máu và tạo thành đường thần kinh tùng để chi phối cho tuyến tùng. Tín hiệu này truyền đạt thông tin về chu kỳ sáng-tối từ võng mạc (qua một đường vòng phức tạp).
+Câu 62. Một bệnh nhân bị đau đầu, buồn nôn và nhìn đôi. Chụp CT cho thấy tình trạng não úng thủy do tắc nghẽn cống trung não. Một khối u nằm ngay phía trên và chèn ép vào cống trung não có khả năng xuất phát từ cấu trúc nào của vùng trên đồi?
+A. Nhân cương
+B. Tuyến tùng
+C. Mép cương
+D. Vân tủy đồi thị
+Đáp án: B
+Giải thích: Tuyến tùng nằm ở một vị trí chiến lược, ngay phía trên và sau của đầu trên cống trung não. Do đó, một khối u phát sinh từ tuyến tùng có xu hướng phát triển và chèn ép vào cống trung não từ phía trên. Sự chèn ép này sẽ làm tắc nghẽn dòng chảy của dịch não tủy từ não thất ba xuống não thất bốn, gây ra tình trạng não úng thủy tắc nghẽn ở các não thất bên và não thất ba. Các triệu chứng của bệnh nhân (đau đầu, buồn nôn do tăng áp lực nội sọ; nhìn đôi do chèn ép vào các trung tâm điều khiển mắt ở trung não gần đó) là điển hình cho hội chứng này.
+Câu 63. Tế bào nguyên ủy của các sợi trong vân tủy đồi thị nằm ở đâu?
+A. Vùng vách 
+B. Cấu tạo hải mã
+C. Phức hợp hạnh nhân
+D. Vùng hạ đồi thị
+Đáp án: A
+Giải thích: Vân tủy đồi thị là đường dẫn truyền thông tin đến các nhân cương. Nguồn gốc của các sợi này, tức là vị trí của các thân tế bào thần kinh, là ở vùng vách, một vùng thuộc hệ viền nằm ở mặt trong của thùy trán.
+Câu 64. Thành bụng của cuống tùng bám vào cấu trúc nào?
+A. Mép trước
+B. Mép cương
+C. Mép sau
+D. Giao thoa thị giác
+Đáp án: C
+Giải thích: Cuống tuyến tùng có hai lá, một lá trên (lưng) và một lá dưới (bụng), tạo ra ngách tùng của não thất ba ở giữa. Lá trên liên quan đến mép cương. Lá dưới, hay thành bụng của cuống tùng, bám vào mép sau.
+Câu 65. Chức năng "chống động dục" của melatonin được suy ra từ quan sát nào?
+A. Nồng độ melatonin cao vào ban đêm
+B. Nồng độ melatonin giảm lúc khởi phát dậy thì và lúc rụng trứng
+C. Melatonin được sản xuất từ serotonin
+D. Tuyến tùng bị vôi hóa theo tuổi
+Đáp án: B
+Giải thích: Cơ sở cho chức năng "chống động dục" của melatonin là quan sát thấy nồng độ của nó trong máu giảm đi tại hai thời điểm quan trọng của hoạt động sinh sản: khi bắt đầu dậy thì và tại thời điểm rụng trứng trong chu kỳ kinh nguyệt. Điều này cho thấy melatonin có thể có vai trò ức chế đối với trục hạ đồi - yên - sinh dục.
+ 
+Phần V: Vùng hạ đồi thị 
+Câu 66. Trên mặt bụng của gian não, vùng hạ đồi thị được giới hạn bởi giao thoa thị giác ở trước và cấu trúc nào ở sau?
+A. Cuống đại não
+B. Các thể vú
+C. Cầu não
+D. Tuyến yên
+Đáp án: B
+Giải thích: Mặt bụng của vùng hạ đồi thị có các mốc giải phẫu rất rõ ràng. Ở phía trước là giao thoa thị giác. Ở phía sau là hai cấu trúc tròn nhỏ, các thể vú. Vùng nằm giữa chúng là củ xám.
+Câu 67. Các hormone vasopressin (ADH) và oxytocin được sản xuất ở các nhân nào của vùng hạ đồi thị?
+A. Nhân cung và nhân bụng giữa
+B. Nhân trên thị và nhân cạnh não thất
+C. Nhân hạ đồi thị sau và các nhân thể vú
+D. Nhân trên chéo thị giác và nhân trước thị
+Đáp án: B
+Giải thích: Vasopressin (hormone chống bài niệu - ADH) và oxytocin là các neurohormone được sản xuất bởi các tế bào thần kinh-tiết lớn. Các thân tế bào này tập trung chủ yếu ở hai nhân của vùng trên thị: nhân trên thị (SON) và nhân cạnh não thất (PVN).
+Câu 68. Các hormone do nhân trên thị và nhân cạnh não thất sản xuất được vận chuyển đến thùy sau tuyến yên thông qua con đường nào?
+A. Hệ thống cửa mỏm hạ não
+B. Dòng chảy của dịch não tủy
+C. Dải hạ đồi - mỏm hạ não (vận chuyển dọc sợi trục)
+D. Khuếch tán qua hàng rào máu não
+Đáp án: C
+Giải thích: Vùng hạ đồi kiểm soát thùy sau tuyến yên một cách trực tiếp. Các sợi trục của các nơron ở nhân trên thị và nhân cạnh não thất tập hợp lại thành một bó gọi là dải hạ đồi - mỏm hạ não. Các túi chứa hormone (vasopressin và oxytocin) được vận chuyển dọc theo các sợi trục này và được dự trữ ở các đầu tận cùng của chúng tại thùy sau tuyến yên để chờ được giải phóng vào máu.
+Câu 69. Vùng hạ đồi thị điều hòa hoạt động của thùy trước tuyến yên bằng cơ chế nào?
+A. Gửi tín hiệu thần kinh trực tiếp đến các tế bào tuyến yên
+B. Giải phóng các hormone điều hòa vào hệ thống cửa mỏm hạ não
+C. Thay đổi nồng độ ion trong máu đến tuyến yên
+D. Gửi tín hiệu qua dịch não tủy
+Đáp án: B
+Giải thích: Ngược lại với thùy sau, vùng hạ đồi kiểm soát thùy trước tuyến yên một cách gián tiếp thông qua một hệ thống mạch máu đặc biệt. Các tế bào thần kinh-tiết nhỏ ở các nhân như nhân cung tiết ra các hormone giải phóng và hormone ức chế vào một mạng mao mạch thứ nhất ở lồi giữa. Máu từ mạng này được thu vào các tĩnh mạch cửa và đưa đến một mạng mao mạch thứ hai ở thùy trước tuyến yên. Tại đây, các hormone hạ đồi tác động lên các tế bào tuyến yên, kích thích hoặc ức chế chúng tiết ra các hormone tương ứng (như TSH, ACTH, GH,...). Hệ thống này được gọi là hệ thống cửa mỏm hạ não.
+Câu 70. Vùng nào của hạ đồi thị chứa các nhân thể vú và là nơi tận cùng của các sợi vòm từ cấu tạo hải mã?
+A. Vùng trên thị 
+B. Vùng củ 
+C. Vùng vú 
+D. Vùng trước thị 
+Đáp án: C
+Giải thích: Vùng hạ đồi thị được chia thành các vùng theo chiều trước-sau. Vùng sau cùng là vùng vú, được đặt tên theo cấu trúc nổi bật nhất của nó là các nhân thể vú. Vùng này là một trạm quan trọng của hệ viền, đóng vai trò là nơi tận cùng của các sợi từ vòm não đi từ cấu tạo hải mã, và là nơi xuất phát của dải vú-đồi thị đi lên các nhân trước của đồi thị.
+Câu 71. Nhân nào của vùng hạ đồi thị được xem là "đồng hồ sinh học" chính của cơ thể, điều hòa nhịp ngày đêm?
+A. Nhân trên thị (SON)
+B. Nhân cạnh não thất (PVN)
+C. Nhân trên chéo thị giác (SCN)
+D. Nhân cung 
+Đáp án: C
+Giải thích: Nhân trên chéo thị giác (SCN) nằm ngay phía trên giao thoa thị giác. Vị trí này rất lý tưởng để nó nhận thông tin trực tiếp về ánh sáng từ võng mạc qua dải võng mạc-hạ đồi. SCN chứa các nơron có khả năng tự tạo ra nhịp điệu hoạt động khoảng 24 giờ. Nó hoạt động như một "nhạc trưởng", đồng bộ hóa các nhịp sinh học khác trong cơ thể (như thân nhiệt, tiết hormone, chu kỳ ngủ-thức) với chu kỳ sáng-tối của môi trường.
+Câu 72. Một bệnh nhân bị một khối u phá hủy phần giữa của vùng hạ đồi thị, bao gồm cả nhân bụng giữa. Triệu chứng nào sau đây có khả năng xảy ra nhất?
+A. Mất cảm giác ngon miệng và sụt cân nghiêm trọng 
+B. Ăn uống vô độ và béo phì 
+C. Mất khả năng điều hòa thân nhiệt 
+D. Đái tháo nhạt 
+Đáp án: B
+Giải thích: Vùng hạ đồi thị có các trung tâm điều hòa việc ăn uống. Nhân bụng giữa (VMH) được coi là "trung tâm gây no". Khi hoạt động, nó tạo ra cảm giác no và ngừng ăn. Do đó, nếu nhân này bị phá hủy, cơ chế gây no sẽ bị mất, dẫn đến việc bệnh nhân ăn liên tục không kiểm soát, gây ra tình trạng béo phì nghiêm trọng. Ngược lại, nhân hạ đồi thị bên được coi là "trung tâm gây đói", tổn thương nó sẽ gây chán ăn.
+Câu 73. Chức năng nào sau đây KHÔNG thuộc sự kiểm soát của vùng hạ đồi thị?
+A. Điều hòa hệ thần kinh tự chủ
+B. Lập kế hoạch và thực hiện các cử động có kỹ năng
+C. Kiểm soát thân nhiệt
+D. Điều hòa việc ăn, uống
+Đáp án: B
+Giải thích: Vùng hạ đồi thị là trung tâm điều khiển tối cao cho nhiều chức năng sống còn và bản năng. Nó điều hòa hệ thần kinh tự chủ (cả giao cảm và đối giao cảm), kiểm soát thân nhiệt (qua các trung tâm ở vùng trước và sau), điều hòa cân bằng nước và điện giải, điều hòa ăn uống, và tham gia vào các hành vi cảm xúc và sinh sản. Tuy nhiên, việc lập kế hoạch và thực hiện các cử động có kỹ năng, phức tạp là chức năng chủ yếu của vỏ não vận động, tiền vận động, tiểu não và các hạch nền, không phải của vùng hạ đồi thị.
+Câu 74. Mỏm hạ não thần kinh được tạo thành bởi những cấu trúc nào?
+A. Thùy trước và thùy giữa tuyến yên
+B. Lồi giữa, cuống phễu và thùy sau tuyến yên
+C. Toàn bộ tuyến yên và cuống tuyến yên
+D. Củ xám và các thể vú
+Đáp án: B
+Giải thích: Mỏm hạ não hay tuyến yên được chia thành hai phần có nguồn gốc phôi thai và chức năng khác nhau. Mỏm hạ não thần kinh có nguồn gốc từ sàn não thất ba, bao gồm ba phần: lồi giữa, cuống phễu và thùy sau tuyến yên (còn gọi là thùy thần kinh). Mỏm hạ não tuyến có nguồn gốc từ túi Rathke, bao gồm thùy trước, thùy giữa và phần củ.
+Câu 75. Một bệnh nhân bị chấn thương sọ não gây đứt cuống tuyến yên. Hậu quả nội tiết nào sau đây được dự đoán sẽ xảy ra một cách vĩnh viễn?
+A. Tăng tiết hormone tăng trưởng (GH)
+B. Suy giáp do thiếu TSH
+C. Đái tháo nhạt do thiếu ADH
+D. Tăng tiết prolactin
+Đáp án: C
+Giải thích: Việc đứt cuống tuyến yên sẽ làm gián đoạn cả hai con đường kiểm soát của hạ đồi.
+1. Đối với thùy sau: Nó sẽ cắt đứt dải hạ đồi-mỏm hạ não, ngăn cản việc vận chuyển ADH và oxytocin từ nơi sản xuất (hạ đồi) đến nơi dự trữ và giải phóng (thùy sau). Hậu quả là thiếu hụt ADH vĩnh viễn, gây ra bệnh đái tháo nhạt (bệnh nhân đi tiểu rất nhiều nước tiểu loãng và luôn khát nước).
+2. Đối với thùy trước: Nó sẽ làm gián đoạn hệ thống cửa. Hầu hết các hormone thùy trước sẽ bị suy giảm (suy giáp, suy thượng thận,...). Tuy nhiên, prolactin là một ngoại lệ. Bình thường, prolactin bị ức chế bởi dopamine từ hạ đồi. Khi cuống yên bị đứt, sự ức chế này mất đi, dẫn đến tăng tiết prolactin. Nhưng hậu quả nghiêm trọng và chắc chắn nhất là đái tháo nhạt.
+Câu 76. Vành đai nào của hạ đồi thị nằm bên ngoài cột của vòm não?
+A. Vành đai quanh não thất
+B. Vành đai giữa
+C. Vành đai bên
+D. Vành đai trên thị
+Đáp án: C
+Giải thích: Cột của vòm não khi đi xuống qua vùng hạ đồi thị để đến thể vú đóng vai trò như một mốc giải phẫu, chia vùng này theo chiều ngang (từ trong ra ngoài) thành ba vành đai. Vành đai quanh não thất nằm sát não thất ba, vành đai giữa nằm giữa vành đai quanh não thất và cột vòm. Vành đai bên nằm ở phía ngoài so với cột vòm.
+Câu 77. Vùng củ của hạ đồi thị tương ứng với vùng có củ xám, lồi giữa và cuống phễu. Nó chứa nhân nào sau đây?
+A. Nhân trên thị
+B. Nhân cạnh não thất
+C. Nhân cung
+D. Các nhân thể vú
+Đáp án: C
+Giải thích: Vùng củ là vùng hạ đồi thị trung gian. Từ trên xuống, vùng này chứa các nhân quan trọng như nhân lưng giữa, nhân bụng giữa và nhân cung. Nhân cung nằm ở sàn não thất ba, ngay trên lồi giữa, có vai trò quan trọng trong việc sản xuất các hormone điều hòa thùy trước tuyến yên và điều hòa việc ăn uống.
+Câu 78. Vùng hạ đồi thị nhận thông tin từ phức hợp hạnh nhân chủ yếu qua bó sợi nào?
+A. Cột vòm 
+B. Vân tận 
+C. Bó giữa của não trước
+D. Dải vú-đồi thị
+Đáp án: B
+Giải thích: Vùng hạ đồi thị là một trung tâm tích hợp, nhận thông tin từ nhiều nguồn. Thông tin về trạng thái cảm xúc, đặc biệt là sợ hãi và lo lắng, được truyền từ phức hợp hạnh nhân đến vùng hạ đồi thị (và cả vùng vách) thông qua một bó sợi hình chữ C gọi là vân tận. Điều này cho phép các trạng thái cảm xúc ảnh hưởng đến các đáp ứng nội tiết và tự chủ của cơ thể.
+Câu 79. Giới hạn trước của vùng hạ đồi thị là cấu trúc nào?
+A. Mép trước
+B. Giao thoa thị giác
+C. Lá tận 
+D. Cột vòm
+Đáp án: C
+Giải thích: Giới hạn trước cùng của gian não và cũng là giới hạn trước của vùng hạ đồi thị là lá tận. Đây là một màng mỏng chất thần kinh căng từ giao thoa thị giác ở dưới lên mép trước ở trên, tạo thành thành trước của não thất ba.
+Câu 80. Ngoài thông tin thần kinh, vùng hạ đồi thị còn cảm nhận được các thông tin đến theo đường máu, NGOẠI TRỪ:
+A. Nhiệt độ máu
+B. Áp suất thẩm thấu của máu
+C. Hàm lượng glucose trong máu
+D. Hình dạng của các tế bào hồng cầu
+Đáp án: D
+Giải thích: Vùng hạ đồi thị có các nơron chuyên biệt hoạt động như những cảm biến cho môi trường bên trong cơ thể. Các nơron này có thể trực tiếp cảm nhận nhiệt độ của máu chảy qua (để điều hòa thân nhiệt), áp suất thẩm thấu của huyết tương (để điều hòa cân bằng nước qua ADH và cảm giác khát), và nồng độ các chất như glucose, acid béo và các hormone khác trong máu (để điều hòa ăn uống và các chức năng nội tiết khác). Nó không có khả năng cảm nhận hình dạng của tế bào máu.
+Câu 81. Vùng trước thị và vùng trên thị của hạ đồi thị được gọi chung là gì?
+A. Vùng hạ đồi thị sau
+B. Vùng hạ đồi thị trung gian
+C. Vùng hạ đồi thị trước
+D. Vùng hạ đồi thị bên
+Đáp án: C
+Giải thích: Theo phân loại, hai vùng nằm ở phía trước nhất là vùng trên thị (nằm trên giao thoa thị giác) và vùng trước thị (nằm sau lá tận). Hai vùng này thường được gộp lại và gọi chung là vùng hạ đồi thị trước. Vùng này có vai trò quan trọng trong điều hòa thân nhiệt và các chức năng của hệ đối giao cảm.
+Câu 82. Hệ thống cửa mỏm hạ não là một hệ thống tĩnh mạch cửa nằm giữa hai mạng mao mạch. Mạng mao mạch thứ nhất nằm ở đâu?
+A. Thùy trước tuyến yên
+B. Thùy sau tuyến yên
+C. Lồi giữa 
+D. Các nhân thể vú
+Đáp án: C
+Giải thích: Hệ thống cửa bắt đầu bằng mạng mao mạch thứ nhất, được hình thành từ các nhánh của động mạch tuyến yên trên. Mạng lưới này nằm ở lồi giữa, một vùng chuyên biệt của sàn não thất ba. Tại đây, các đầu tận cùng của các nơron thần kinh-tiết nhỏ giải phóng các hormone điều hòa vào máu.
+Câu 83. Mạng mao mạch thứ hai của hệ thống cửa mỏm hạ não nằm ở đâu và có chức năng gì?
+A. Nằm ở thùy sau, giải phóng ADH và oxytocin
+B. Nằm ở lồi giữa, tiếp nhận hormone hạ đồi
+C. Nằm ở thùy trước, nơi hormone hạ đồi tác động lên tế bào tuyến yên
+D. Nằm ở đồi thị, điều hòa cảm giác
+Đáp án: C
+Giải thích: Máu từ mạng mao mạch thứ nhất ở lồi giữa được thu vào các tĩnh mạch cửa dài, chạy dọc cuống tuyến yên và đổ vào mạng mao mạch thứ hai. Mạng mao mạch thứ hai này phân bố rộng khắp trong thùy trước tuyến yên. Tại đây, các hormone điều hòa từ hạ đồi thoát ra khỏi mao mạch và tác động lên các quần thể tế bào tuyến yên chuyên biệt, kích thích hoặc ức chế chúng sản xuất và tiết ra các hormone của thùy trước.
+Câu 84. Nhân nào của hạ đồi thị là nơi xuất phát của dải vú-đồi thị?
+A. Nhân trên thị
+B. Nhân cung
+C. Các nhân thể vú
+D. Nhân hạ đồi thị sau
+Đáp án: C
+Giải thích: Các nhân thể vú, thuộc vùng hạ đồi thị sau, là một trạm chuyển tiếp quan trọng trong vòng Papez. Chúng nhận đầu vào từ hải mã qua vòm não và gửi đầu ra chính của chúng lên các nhân trước của đồi thị thông qua một bó sợi nổi bật gọi là dải vú-đồi thị.
+Câu 85. Một bệnh nhân có biểu hiện sốt cao không rõ nguyên nhân, không đáp ứng với thuốc hạ sốt và kháng sinh. Nghi ngờ có tổn thương trung tâm điều nhiệt. Vùng nào của hạ đồi thị chịu trách nhiệm chính trong việc chống lại nhiệt độ cao (tản nhiệt)?
+A. Vùng hạ đồi thị sau
+B. Vùng hạ đồi thị trước (đặc biệt là vùng trước thị)
+C. Vùng hạ đồi thị bên
+D. Vùng vú
+Đáp án: B
+Giải thích: Vùng hạ đồi thị có các trung tâm điều nhiệt riêng biệt. Vùng hạ đồi thị trước (bao gồm cả vùng trước thị) chứa các nơron nhạy cảm với nhiệt. Khi nhiệt độ máu tăng lên, vùng này sẽ kích hoạt các cơ chế tản nhiệt, chẳng hạn như giãn mạch da và đổ mồ hôi. Do đó, tổn thương vùng này sẽ gây ra tình trạng tăng thân nhiệt. Ngược lại, vùng hạ đồi thị sau điều khiển các cơ chế sinh nhiệt và giữ nhiệt (như co mạch, run).
+Câu 86. Cuống tuyến yên được tạo nên bởi những thành phần nào?
+A. Chỉ có cuống phễu
+B. Chỉ có thùy sau tuyến yên
+C. Cuống phễu, phần củ và các tĩnh mạch của hệ cửa mỏm hạ não
+D. Toàn bộ vùng hạ đồi thị
+Đáp án: C
+Giải thích: Cuống tuyến yên là cấu trúc nối liền vùng hạ đồi thị với khối chính của tuyến yên. Nó bao gồm phần lõi là cuống phễu, được bao bọc bởi phần củ, và đi kèm với đó là các tĩnh mạch cửa dài của hệ thống cửa mỏm hạ não.
+Câu 87. Vùng hạ đồi thị kiểm soát hệ thần kinh tự chủ bằng cách gửi các sợi đi tới đâu?
+A. Trực tiếp đến các cơ quan đích
+B. Các nhân thần kinh tự chủ ở thân não và tủy sống
+C. Vỏ não vận động
+D. Tiểu não
+Đáp án: B
+Giải thích: Vùng hạ đồi thị là trung tâm điều khiển cao nhất của hệ thần kinh tự chủ. Nó không chi phối trực tiếp các cơ quan mà thực hiện chức năng này bằng cách gửi các đường dẫn truyền đi xuống (chủ yếu qua bó dọc lưng và bó não trước giữa) đến các trung tâm tự chủ cấp thấp hơn. Các trung tâm này bao gồm các nhân đối giao cảm của các dây thần kinh sọ ở thân não (ví dụ, nhân Edinger-Westphal, các nhân nước bọt, nhân lưng của thần kinh X) và các nơron giao cảm và đối giao cảm ở tủy sống.
+Câu 88. Mỏm hạ não tuyến được tạo nên bởi những thành phần nào?
+A. Thùy sau, cuống phễu, lồi giữa
+B. Thùy trước, thùy giữa và phần củ
+C. Chỉ có thùy trước
+D. Chỉ có lồi giữa và cuống phễu
+Đáp án: B
+Giải thích: Mỏm hạ não tuyến là phần có nguồn gốc từ biểu mô miệng (túi Rathke). Nó bao gồm ba phần: thùy trước, là phần lớn nhất và sản xuất hầu hết các hormone; thùy giữa, kém phát triển ở người; và phần củ, là một lớp mỏng bao quanh cuống phễu.
+Câu 89. Vùng hạ đồi thị nhận thông tin từ cấu tạo hải mã qua bó sợi nào?
+A. Vân tận
+B. Dải vú-đồi thị
+C. Cột vòm 
+D. Bó dưới đồi thị
+Đáp án: C
+Giải thích: Cấu tạo hải mã, một cấu trúc quan trọng cho trí nhớ, gửi đầu ra chính của nó đến vùng hạ đồi thị (cụ thể là thể vú) và vùng vách thông qua một bó sợi chất trắng lớn, hình chữ C gọi là vòm não. Cột của vòm não đi xuống qua vùng hạ đồi thị để đến đích của nó.
+Câu 90. "Tế bào thần kinh-tiết" là thuật ngữ dùng để chỉ các tế bào thần kinh ở hạ đồi thị có khả năng đặc biệt nào?
+A. Dẫn truyền tín hiệu nhanh hơn các nơron khác
+B. Tổng hợp và tiết ra các hormone
+C. Chỉ hoạt động vào ban đêm
+D. Tự tái tạo sau tổn thương
+Đáp án: B
+Giải thích: Một số nơron ở vùng hạ đồi thị (ví dụ ở các nhân trên thị, cạnh não thất, nhân cung) có chức năng kép. Chúng vừa là tế bào thần kinh, có khả năng tạo và dẫn truyền điện thế hoạt động, vừa có khả năng tổng hợp các chất hóa học (hormone) và giải phóng chúng vào dòng máu giống như các tế bào nội tiết. Do đó, chúng được gọi là "tế bào thần kinh-tiết".
+ 
+Phần VI: Não thất ba 
+Câu 91. Não thất ba thông với các não thất bên qua cấu trúc nào?
+A. Cống trung não (cống Sylvius)
+B. Lỗ bên (lỗ Luschka)
+C. Lỗ giữa (lỗ Magendie)
+D. Các lỗ gian não thất (lỗ Monro)
+Đáp án: D
+Giải thích: Não thất ba nằm ở vị trí trung tâm, nối liền các não thất bên với phần còn lại của hệ thống não thất. Nó thông với mỗi não thất bên ở phía trước trên thông qua một lỗ gọi là lỗ gian não thất, hay lỗ Monro.
+Câu 92. Não thất ba thông với não thất bốn qua cấu trúc nào?
+A. Cống trung não
+B. Các lỗ gian não thất
+C. Ngách phễu
+D. Ngách trên tùng
+Đáp án: A
+Giải thích: Dịch não tủy chảy từ não thất ba xuống não thất bốn thông qua một kênh hẹp đi xuyên qua trung não, gọi là cống trung não hay cống Sylvius. Tắc nghẽn ở kênh hẹp này là một nguyên nhân phổ biến gây não úng thủy.
+Câu 93. Thành bên của não thất ba được tạo nên bởi những cấu trúc nào?
+A. Thể chai và vòm não
+B. Mặt trong đồi thị và vùng hạ đồi thị
+C. Nhân đuôi và bao trong
+D. Tuyến tùng và mép sau
+Đáp án: B
+Giải thích: Mỗi thành bên của não thất ba được chia làm hai phần bởi một rãnh nông gọi là rãnh hạ đồi thị. Phần trên của thành bên được tạo bởi mặt trong của đồi thị. Phần dưới được tạo bởi vùng hạ đồi thị.
+Câu 94. Thành trên (mái) của não thất ba được tạo nên chủ yếu bởi cấu trúc nào?
+A. Thể chai
+B. Vòm não
+C. Đám rối mạch mạc của não thất ba
+D. Mép cương
+Đáp án: C
+Giải thích: Thành trên hay mái của não thất ba là một cấu trúc phức tạp. Nó được tạo nên bởi lớp màng nội tủy căng giữa hai vân tủy đồi thị, và trên đó là tấm mạch mạc và đám rối mạch mạc của não thất ba, nơi sản xuất dịch não tủy. Nằm trên nữa là thân vòm và thể chai.
+Câu 95. Thành trước của não thất ba được tạo nên bởi lá tận, đi từ mép trước tới cấu trúc nào?
+A. Thể vú
+B. Giao thoa thị giác
+C. Tuyến tùng
+D. Mép sau
+Đáp án: B
+Giải thích: Thành trước của não thất ba được hình thành bởi một tấm mỏng chất thần kinh gọi là lá tận. Lá này căng từ bờ trên của giao thoa thị giác ở dưới lên bờ dưới của mép trước ở trên.
+Câu 96. Ngách nào của não thất ba mở rộng vào cuống tuyến tùng?
+A. Ngách phễu
+B. Ngách trên thị
+C. Ngách tùng
+D. Ngách trên tùng
+Đáp án: C
+Giải thích: Não thất ba có một số ngách nhỏ mở rộng vào các cấu trúc xung quanh. Ngách tùng là một ngách nhỏ đi về phía sau, mở rộng vào phần gốc của cuống tuyến tùng. Ngách trên tùng nằm ngay phía trên nó.
+Câu 97. Ngách phễu của não thất ba đi vào cấu trúc nào của vùng hạ đồi thị?
+A. Thể vú
+B. Giao thoa thị giác
+C. Lồi giữa và cuống phễu
+D. Lá tận
+Đáp án: C
+Giải thích: Ở sàn của não thất ba, có một ngách hình phễu đi xuống dưới và ra trước, gọi là ngách phễu. Ngách này mở rộng vào lồi giữa và phần trên của cuống phễu, là phần thuộc mỏm hạ não thần kinh.
+Câu 98. Một bệnh nhi sơ sinh có đầu to nhanh. Chụp MRI cho thấy cả hai não thất bên và não thất ba đều giãn rất lớn, trong khi não thất bốn có kích thước bình thường. Vị trí tắc nghẽn dòng chảy dịch não tủy có khả năng cao nhất là ở đâu?
+A. Lỗ gian não thất (Monro)
+B. Cống trung não (Sylvius)
+C. Các lỗ của não thất bốn (Luschka và Magendie)
+D. Không gian dưới nhện
+Đáp án: B
+Giải thích: Mô hình giãn não thất cung cấp thông tin quan trọng để định vị vị trí tắc nghẽn. Dịch não tủy chảy từ các não thất bên -> qua lỗ Monro -> vào não thất ba -> qua cống trung não -> vào não thất bốn. Nếu não thất bốn bình thường nhưng các não thất ở trên nó (bên và ba) đều giãn, điều này chứng tỏ dòng chảy bị chặn lại ở ngay trước khi vào não thất bốn. Vị trí đó chính là cống trung não. Đây là dạng não úng thủy tắc nghẽn phổ biến ở trẻ em.
+Câu 99. Dính gian đồi thị là cấu trúc nối hai đồi thị, đi xuyên qua khoang nào?
+A. Não thất bên
+B. Não thất ba
+C. Não thất bốn
+D. Bể gian cuống
+Đáp án: B
+Giải thích: Dính gian đồi thị là một cầu chất xám nối mặt trong của hai đồi thị. Vì mặt trong của hai đồi thị tạo nên thành bên của não thất ba, nên dính gian đồi thị phải đi xuyên qua khoang của não thất ba để nối chúng lại với nhau.
+Câu 100. Một khối u phát triển và chèn ép vào lỗ gian não thất bên trái. Hậu quả trực tiếp sẽ là gì?
+A. Giãn toàn bộ hệ thống não thất
+B. Giãn não thất bốn đơn độc
+C. Giãn não thất bên trái đơn độc
+D. Giãn não thất ba và não thất bốn
+Đáp án: C
+Giải thích: Lỗ gian não thất (Monro) là đường thoát duy nhất của dịch não tủy từ não thất bên tương ứng để vào não thất ba. Nếu lỗ gian não thất bên trái bị tắc, dịch não tủy được sản xuất trong não thất bên trái sẽ bị ứ đọng lại, gây ra giãn (não úng thủy) đơn độc ở não thất bên trái.
+        `;
+
+        function parseQuizData(text) {
+            const lines = text.split('\n').map(l => l.trim()).filter(l => l);
+            const questions = [];
+            let currentQ = null;
+            let skipMode = true;
+
+            lines.forEach(line => {
+                const isOptionA = line.match(/^A[\.\)]\s*(.*)/i);
+                const isOptionB = line.match(/^B[\.\)]\s*(.*)/i);
+                const isOptionC = line.match(/^C[\.\)]\s*(.*)/i);
+                const isOptionD = line.match(/^D[\.\)]\s*(.*)/i);
+                const isOptionE = line.match(/^E[\.\)]\s*(.*)/i);
+                const isAnswer = line.match(/^Đáp án(?: đúng)?:\s*([A-E])/i);
+                const isQuestionHeader = line.match(/^Câu\s*(\d+)[^\.\:]*[\.\:]?\s*(.*)/i);
+
+                if (isQuestionHeader) {
+                    skipMode = false;
+                    let id = isQuestionHeader[1];
+                    let textPart = isQuestionHeader[2] || '';
+                    currentQ = { id: id, question: textPart, options: {}, answer: '' };
+                } else if (isAnswer) {
+                    if (currentQ) {
+                        currentQ.answer = isAnswer[1].toUpperCase();
+                        questions.push(currentQ);
+                        currentQ = null;
+                        skipMode = true; 
+                    }
+                } else if (!skipMode && currentQ) {
+                    if (isOptionA) currentQ.options['A'] = isOptionA[1].trim();
+                    else if (isOptionB) currentQ.options['B'] = isOptionB[1].trim();
+                    else if (isOptionC) currentQ.options['C'] = isOptionC[1].trim();
+                    else if (isOptionD) currentQ.options['D'] = isOptionD[1].trim();
+                    else if (isOptionE) currentQ.options['E'] = isOptionE[1].trim();
+                    else if (!line.match(/^(CÂU HỎI TRẮC NGHIỆM|TEAMDRCAT|Tài liệu|Phần|Mục|Bảng|\[\.\.\.)/i)) {
+                        currentQ.question += (currentQ.question ? ' ' : '') + line;
+                    }
+                }
+            });
+            return questions;
+        }
+
+        function App() {
+            const [appState, setAppState] = useState('intro');
+            const [questions, setQuestions] = useState([]);
+            const [currentIndex, setCurrentIndex] = useState(0);
+            const [answers, setAnswers] = useState({});
+            const [flagged, setFlagged] = useState(new Set());
+            const [timeRemaining, setTimeRemaining] = useState(90 * 60); 
+            const [showMatrix, setShowMatrix] = useState(false);
+            const [isPaused, setIsPaused] = useState(false);
+            
+            const scrollContainerRef = useRef(null);
+
+            useEffect(() => {
+                setQuestions(parseQuizData(rawQuizData));
+            }, []);
+
+            useEffect(() => {
+                if (appState === 'result' && scrollContainerRef.current) {
+                    scrollContainerRef.current.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+            }, [appState]);
+
+            useEffect(() => {
+                let timer;
+                if (appState === 'quiz' && !isPaused && timeRemaining > 0) {
+                    timer = setInterval(() => setTimeRemaining(p => p - 1), 1000);
+                } else if (timeRemaining <= 0 && appState === 'quiz') {
+                    setAppState('result');
+                }
+                return () => clearInterval(timer);
+            }, [appState, timeRemaining, isPaused]);
+
+            const formatTime = (seconds) => {
+                const h = Math.floor(seconds / 3600);
+                const m = Math.floor((seconds % 3600) / 60);
+                const s = seconds % 60;
+                if (h > 0) return `${h}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+                return `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+            };
+
+            const startQuiz = () => {
+                setAppState('quiz');
+                setAnswers({});
+                setFlagged(new Set());
+                setTimeRemaining(90 * 60);
+                setCurrentIndex(0);
+                setIsPaused(false);
+            };
+
+            const restartQuiz = () => {
+                setAppState('intro');
+                setAnswers({});
+                setFlagged(new Set());
+                setTimeRemaining(90 * 60);
+                setCurrentIndex(0);
+                setShowMatrix(false);
+                if (scrollContainerRef.current) {
+                    scrollContainerRef.current.scrollTo({ top: 0 });
+                }
+            };
+
+            const togglePause = () => { if (appState === 'quiz') setIsPaused(!isPaused); };
+
+            const handleSelectAnswer = (key) => {
+                if (answers[currentIndex] || appState !== 'quiz' || isPaused) return;
+                setAnswers(prev => ({ ...prev, [currentIndex]: key }));
+            };
+
+            const toggleFlag = () => {
+                const newFlagged = new Set(flagged);
+                if (newFlagged.has(currentIndex)) newFlagged.delete(currentIndex);
+                else newFlagged.add(currentIndex);
+                setFlagged(newFlagged);
+            };
+
+            const calculateScore = () => questions.reduce((acc, q, i) => (answers[i] === q.answer ? acc + 1 : acc), 0);
+
+            const getEncouragement = () => {
+                if(questions.length === 0) return null;
+                const score = calculateScore();
+                const percent = score / questions.length;
+                if (percent >= 0.9) return { title: "Gian Não Tinh Tường!", text: "Xuất sắc! Các tín hiệu tiếp hợp của bạn vô cùng hoàn hảo. Kiến thức thần kinh cực vững vàng!", icon: "fa-network-wired", color: "text-cyan-700 bg-cyan-100 border-cyan-300" };
+                if (percent >= 0.7) return { title: "Dẫn Truyền Tốt!", text: "Rất tốt! Khả năng ghi nhớ và xử lý thông tin tại đồi thị của bạn rất ấn tượng. Cố lên nhé!", icon: "fa-stethoscope", color: "text-blue-600 bg-blue-50 border-blue-200" };
+                if (percent >= 0.5) return { title: "Cần Củng Cố Mạng Lưới!", text: "Kiến thức về các nhân và chức năng gian não khá phức tạp. Hãy ôn lại bài một chút nhé!", icon: "fa-book-medical", color: "text-orange-500 bg-orange-50 border-orange-200" };
+                return { title: "Tín Hiệu Bị Tắc Nghẽn!", text: "Đừng nản chí! Hãy xem lại phần giải thích để khơi thông lại các luồng thông tin và làm lại bài!", icon: "fa-notes-medical", color: "text-red-500 bg-red-50 border-red-200" };
+            };
+
+            if (appState === 'intro') {
+                return (
+                    <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-4">
+                        <div className="max-w-2xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-100">
+                            <div className="bg-cyan-600 p-10 flex flex-col items-center text-white text-center">
+                                <div className="bg-white/20 p-5 rounded-full mb-5 shadow-inner"><i className="fa-solid fa-network-wired text-5xl text-white"></i></div>
+                                <h1 className="text-3xl md:text-4xl font-extrabold uppercase tracking-tight mb-2">Giải Phẫu Gian Não</h1>
+                                <p className="text-cyan-100 text-lg font-medium opacity-90 tracking-wide">TÀI LIỆU ĐƯỢC BIÊN SOẠN BỞI TEAMDRCAT</p>
+                            </div>
+                            <div className="p-10">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                                    <div className="flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-slate-200 shadow-sm">
+                                        <div className="bg-blue-100 p-3 rounded-xl text-blue-600"><i className="fa-solid fa-list-check text-2xl"></i></div>
+                                        <div><p className="text-xs text-slate-500 font-bold uppercase">Tổng câu hỏi</p><p className="text-2xl font-black text-slate-800">{questions.length}</p></div>
+                                    </div>
+                                    <div className="flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-slate-200 shadow-sm">
+                                        <div className="bg-orange-100 p-3 rounded-xl text-orange-600"><i className="fa-regular fa-clock text-2xl"></i></div>
+                                        <div><p className="text-xs text-slate-500 font-bold uppercase">Thời gian</p><p className="text-2xl font-black text-slate-800">90 Phút</p></div>
+                                    </div>
+                                </div>
+                                <div className="bg-cyan-50 rounded-2xl p-6 mb-10 border border-cyan-200 flex items-start gap-4 text-cyan-800">
+                                    <i className="fa-solid fa-circle-exclamation shrink-0 mt-1 text-xl"></i>
+                                    <div className="text-sm leading-relaxed">
+                                        <p className="font-bold mb-1">Hướng dẫn làm bài:</p>
+                                        <ul className="list-disc pl-5 space-y-1">
+                                            <li>Kết quả đúng/sai sẽ hiển thị <strong className="text-cyan-900">ngay lập tức</strong> khi chọn.</li>
+                                            <li>Khi đã chọn, bạn <strong className="text-cyan-900">không thể thay đổi</strong> đáp án của câu đó.</li>
+                                            <li>Sử dụng nút <strong className="text-cyan-900">Đánh dấu cờ</strong> để lưu lại những câu khó.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <button onClick={startQuiz} className="w-full bg-cyan-600 hover:bg-cyan-700 text-white text-xl font-bold py-5 rounded-2xl transition-all shadow-lg hover:shadow-cyan-600/40 flex items-center justify-center gap-3 uppercase tracking-wide">
+                                    <i className="fa-solid fa-play text-xl"></i> Bắt đầu làm bài
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                );
+            }
+
+            const currentQ = questions[currentIndex];
+            const hasAnsweredCurrent = !!answers[currentIndex];
+            const msg = getEncouragement();
+
+            return (
+                <div className="min-h-screen bg-slate-50 flex flex-col md:flex-row">
+                    {showMatrix && <div className="fixed inset-0 bg-slate-900/60 z-20 md:hidden backdrop-blur-sm" onClick={() => setShowMatrix(false)}></div>}
+                    
+                    <aside className={`fixed md:sticky top-0 right-0 h-screen w-[360px] md:w-[450px] bg-white border-l border-slate-200 z-30 flex flex-col transition-transform duration-300 ${showMatrix ? 'translate-x-0' : 'translate-x-full md:translate-x-0'} md:order-2 shadow-2xl md:shadow-none`}>
+                        <div className="p-6 border-b flex justify-between items-center bg-white sticky top-0">
+                            <h2 className="font-black text-slate-800 flex items-center gap-2 uppercase tracking-tighter text-lg"><i className="fa-solid fa-book-open text-xl text-cyan-600"></i> Danh sách câu hỏi</h2>
+                            <button className="md:hidden text-slate-400 p-2 bg-slate-100 rounded-full hover:bg-slate-200 transition-colors" onClick={() => setShowMatrix(false)}><i className="fa-solid fa-xmark text-xl"></i></button>
+                        </div>
+                        <div className="flex-1 overflow-y-auto p-6 custom-scrollbar grid grid-cols-6 gap-3 content-start">
+                            {questions.map((q, i) => {
+                                let style = "bg-slate-50 text-slate-400 border-slate-200";
+                                if (!!answers[i]) style = answers[i] === questions[i].answer ? "bg-emerald-100 text-emerald-700 border-emerald-300" : "bg-red-100 text-red-700 border-red-300";
+                                if (currentIndex === i && appState !== 'review') style += " ring-2 ring-cyan-500 ring-offset-2";
+                                if (flagged.has(i)) style += " !border-orange-400 !bg-orange-50 text-orange-600";
+                                return (
+                                    <button key={i} onClick={() => { if (appState === 'review') { document.getElementById(`review-q-${i}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); } else { setCurrentIndex(i); } if(window.innerWidth < 768) setShowMatrix(false); }} className={`h-12 w-full rounded-xl text-sm font-extrabold border-2 transition-all relative flex items-center justify-center hover:brightness-95 ${style}`}>
+                                        {i + 1}
+                                        {flagged.has(i) && <div className="absolute -top-1.5 -right-1.5 w-3.5 h-3.5 bg-orange-500 rounded-full border-2 border-white shadow-sm"></div>}
+                                    </button>
+                                );
+                            })}
+                        </div>
+                        <div className="p-6 border-t bg-slate-50">
+                            {appState === 'quiz' ? (
+                                <button onClick={() => setAppState('result')} className="w-full bg-cyan-700 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 uppercase tracking-wider hover:bg-cyan-800 transition-colors"><i className="fa-solid fa-paper-plane text-lg"></i> Nộp bài</button>
+                            ) : appState === 'review' ? (
+                                <button onClick={() => setAppState('result')} className="w-full bg-cyan-700 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 uppercase tracking-wider hover:bg-cyan-800 transition-colors"><i className="fa-solid fa-arrow-left text-lg"></i> Về bảng điểm</button>
+                            ) : (
+                                <button onClick={restartQuiz} className="w-full bg-cyan-600 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-cyan-700 transition-colors"><i className="fa-solid fa-rotate-right text-lg"></i> Làm lại từ đầu</button>
+                            )}
+                        </div>
+                    </aside>
+
+                    <main className="flex-1 flex flex-col h-screen md:order-1 overflow-hidden">
+                        <header className="bg-white border-b px-6 py-4 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                            <div className="flex items-center gap-4">
+                                <div className="w-12 h-12 bg-cyan-600 rounded-2xl flex items-center justify-center text-white shadow-lg shadow-cyan-200"><i className="fa-solid fa-network-wired text-2xl"></i></div>
+                                <div className="hidden sm:block"><h1 className="text-sm font-black text-slate-800 uppercase tracking-tight">Giải Phẫu Gian Não</h1><p className="text-[11px] text-slate-500 font-bold uppercase tracking-widest">Tài liệu bởi TeamDrCat</p></div>
+                            </div>
+                            <div className="flex items-center gap-4">
+                                {appState === 'quiz' && (
+                                    <React.Fragment>
+                                        <div className={`px-5 py-2.5 rounded-2xl font-mono text-xl font-black border-2 flex items-center gap-2 ${timeRemaining < 300 ? 'bg-red-50 border-red-200 text-red-600 animate-pulse' : 'bg-slate-50 border-slate-200 text-slate-700'}`}>
+                                            <i className="fa-regular fa-clock text-xl"></i> {formatTime(timeRemaining)}
+                                        </div>
+                                        <button onClick={togglePause} className="p-3 bg-slate-100 rounded-2xl hover:bg-slate-200 transition-colors text-cyan-600">
+                                            {isPaused ? <i className="fa-solid fa-play text-xl"></i> : <i className="fa-solid fa-pause text-xl"></i>}
+                                        </button>
+                                    </React.Fragment>
+                                )}
+                                {appState === 'review' && <div className="px-5 py-2.5 rounded-2xl font-bold bg-orange-100 text-orange-700 flex items-center gap-2"><i className="fa-solid fa-eye text-lg"></i> <span className="hidden sm:inline">Chế độ xem lại</span></div>}
+                                <button className="md:hidden bg-slate-100 text-cyan-600 px-4 py-3 font-bold rounded-2xl flex items-center gap-2" onClick={() => setShowMatrix(true)}><i className="fa-solid fa-bars text-lg"></i></button>
+                            </div>
+                        </header>
+
+                        <div ref={scrollContainerRef} className="flex-1 overflow-y-auto p-4 md:p-8 custom-scrollbar">
+                            <div className="max-w-4xl mx-auto w-full pb-8">
+                                {isPaused ? (
+                                    <div className="bg-white rounded-3xl p-16 text-center shadow-xl border border-slate-100 animate-in fade-in zoom-in duration-300 mt-10">
+                                        <div className="w-24 h-24 bg-cyan-50 text-cyan-600 rounded-full flex items-center justify-center mx-auto mb-8"><i className="fa-solid fa-pause text-5xl"></i></div>
+                                        <h2 className="text-3xl font-black text-slate-800 mb-4">Bài thi đang tạm dừng</h2>
+                                        <button onClick={togglePause} className="bg-cyan-600 text-white px-12 py-4 rounded-2xl font-bold text-xl shadow-lg shadow-cyan-200 hover:bg-cyan-700 transition-all">Tiếp tục ngay</button>
+                                    </div>
+                                ) : appState === 'result' ? (
+                                    <div className="space-y-8 animate-in slide-in-from-bottom-8 duration-500 mt-4">
+                                        <div className="bg-white p-10 md:p-12 rounded-[2rem] text-center shadow-xl border border-slate-100 relative overflow-hidden">
+                                            <div className="absolute top-0 left-0 w-full h-2 bg-emerald-500"></div>
+                                            <div className="w-24 h-24 bg-emerald-500 text-white rounded-full flex items-center justify-center text-5xl mx-auto mb-6 shadow-lg border-4 border-emerald-50"><i className="fa-solid fa-shield-halved text-4xl"></i></div>
+                                            <h2 className="text-3xl font-black text-slate-800 mb-6">Hoàn thành bài test!</h2>
+                                            {msg && <div className={`p-6 rounded-2xl border mb-8 flex flex-col items-center gap-2 ${msg.color}`}><i className={`fa-solid ${msg.icon} text-4xl mb-1 opacity-80`}></i><h3 className="text-xl font-black uppercase tracking-wide">{msg.title}</h3><p className="text-base font-medium opacity-90 max-w-lg">{msg.text}</p></div>}
+                                            <div className="flex flex-col items-center gap-1 mb-8"><div className="flex items-baseline gap-2"><span className="text-7xl font-black text-slate-900 tracking-tighter">{calculateScore()}</span><span className="text-2xl font-bold text-slate-300">/ {questions.length}</span></div><p className="text-slate-400 font-bold uppercase tracking-widest text-xs">Điểm số của bạn</p></div>
+                                            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
+                                                <div className="bg-emerald-50 p-3 rounded-xl border border-emerald-100"><p className="text-[10px] font-black text-emerald-600 uppercase mb-1">Đúng</p><p className="text-xl font-black text-emerald-700">{calculateScore()}</p></div>
+                                                <div className="bg-red-50 p-3 rounded-xl border border-red-100"><p className="text-[10px] font-black text-red-600 uppercase mb-1">Sai</p><p className="text-xl font-black text-red-700">{Object.keys(answers).length - calculateScore()}</p></div>
+                                                <div className="bg-slate-50 p-3 rounded-xl border border-slate-200"><p className="text-[10px] font-black text-slate-500 uppercase mb-1">Bỏ qua</p><p className="text-xl font-black text-slate-600">{questions.length - Object.keys(answers).length}</p></div>
+                                                <div className="bg-orange-50 p-3 rounded-xl border border-orange-100"><p className="text-[10px] font-black text-orange-600 uppercase mb-1">Cờ</p><p className="text-xl font-black text-orange-700">{flagged.size}</p></div>
+                                            </div>
+                                            <button onClick={restartQuiz} className="w-full bg-slate-900 hover:bg-slate-800 text-white text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-slate-500/30 uppercase tracking-wide mb-3"><i className="fa-solid fa-rotate-right text-xl"></i> Làm lại bài test</button>
+                                            <button onClick={() => { setAppState('review'); setCurrentIndex(0); }} className="w-full bg-cyan-100 hover:bg-cyan-200 text-cyan-700 text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all uppercase tracking-wide"><i className="fa-solid fa-eye text-xl"></i> Xem lại bài làm</button>
+                                        </div>
+                                    </div>
+                                ) : appState === 'review' ? (
+                                    <div className="space-y-6 animate-in fade-in duration-300">
+                                        <div className="bg-orange-50 p-4 rounded-2xl border border-orange-200 flex items-center justify-between shadow-sm sticky top-0 z-20"><h2 className="text-lg font-black text-orange-800 uppercase tracking-tight"><i className="fa-solid fa-list-check mr-2"></i> Danh sách tất cả câu hỏi</h2></div>
+                                        {questions.length > 0 ? questions.map((q, index) => {
+                                            const isSelected = !!answers[index];
+                                            const isCorrect = answers[index] === q.answer;
+                                            return (
+                                                <div key={index} id={`review-q-${index}`} className={`bg-white rounded-[1.5rem] shadow-sm border-2 p-6 md:p-8 relative overflow-hidden ${isSelected ? (isCorrect ? 'border-emerald-200' : 'border-red-200') : 'border-slate-200'}`}>
+                                                    <div className="flex justify-between items-center mb-6">
+                                                        <div className="flex items-center gap-3">
+                                                            <span className={`px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest text-white shadow-sm ${isSelected ? (isCorrect ? 'bg-emerald-500' : 'bg-red-500') : 'bg-slate-400'}`}>Câu {q.id}</span>
+                                                            {isSelected ? (isCorrect ? <span className="text-emerald-600 font-bold text-sm"><i className="fa-solid fa-check mr-1"></i>Đúng</span> : <span className="text-red-600 font-bold text-sm"><i className="fa-solid fa-xmark mr-1"></i>Sai</span>) : <span className="text-slate-500 font-bold text-sm"><i className="fa-solid fa-minus mr-1"></i>Chưa trả lời</span>}
+                                                        </div>
+                                                    </div>
+                                                    <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-snug mb-6">{q.question}</h3>
+                                                    <div className="grid gap-3">
+                                                        {['A', 'B', 'C', 'D', 'E'].map(key => {
+                                                            const label = q.options[key];
+                                                            if (!label) return null;
+                                                            const isUserChoice = answers[index] === key;
+                                                            const isCorrectOption = q.answer === key;
+                                                            let stateStyle = "border-slate-200 bg-slate-50 text-slate-500 opacity-70 grayscale";
+                                                            if (isCorrectOption) stateStyle = "bg-emerald-50 border-emerald-500 text-emerald-800 shadow-sm ring-1 ring-emerald-500";
+                                                            else if (isUserChoice) stateStyle = "bg-red-50 border-red-500 text-red-800 shadow-sm";
+                                                            return (
+                                                                <div key={key} className={`w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 relative ${stateStyle}`}>
+                                                                    <span className={`w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 ${isCorrectOption ? 'bg-emerald-500 text-white border-emerald-500' : isUserChoice ? 'bg-red-500 text-white border-red-500' : 'bg-white text-slate-500 border-2 border-slate-200'}`}>{key}</span>
+                                                                    <span className="text-base font-medium leading-normal flex-1 pr-8">{label}</span>
+                                                                    {isCorrectOption && <i className="fa-solid fa-circle-check text-2xl text-emerald-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                    {isUserChoice && !isCorrectOption && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                </div>
+                                                            );
+                                                        })}
+                                                    </div>
+                                                </div>
+                                            );
+                                        }) : (
+                                            <div className="bg-red-50 text-red-600 p-8 rounded-2xl text-center border-2 border-red-200">
+                                                <i className="fa-solid fa-triangle-exclamation text-4xl mb-3"></i>
+                                                <h3 className="text-xl font-bold">Chưa có dữ liệu câu hỏi</h3>
+                                                <p className="mt-2">Vui lòng dán toàn bộ nội dung file Word vào biến <b>rawQuizData</b> trong mã nguồn.</p>
+                                            </div>
+                                        )}
+                                    </div>
+                                ) : (
+                                    <div className="space-y-4">
+                                        {questions.length > 0 ? (
+                                            <div className="bg-white rounded-[1.5rem] shadow-sm border border-slate-200 p-6 md:p-8 relative overflow-hidden">
+                                                <div className="flex justify-between items-center mb-6">
+                                                    <div className="flex items-center gap-2">
+                                                        <span className="bg-cyan-600 text-white px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest shadow-sm">Câu {currentQ?.id}</span>
+                                                        <span className="text-slate-400 font-bold text-xs tracking-widest uppercase">/ {questions.length}</span>
+                                                    </div>
+                                                    <button onClick={toggleFlag} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border ${flagged.has(currentIndex) ? 'bg-orange-50 border-orange-400 text-orange-600' : 'bg-white border-slate-200 text-slate-400 hover:text-slate-600'}`}><i className="fa-solid fa-flag text-sm"></i><span className="hidden sm:inline">Đánh dấu</span></button>
+                                                </div>
+                                                <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-snug mb-6">{currentQ?.question}</h3>
+                                                <div className="grid gap-3">
+                                                    {['A', 'B', 'C', 'D', 'E'].map(key => {
+                                                        const label = currentQ?.options[key];
+                                                        if (!label) return null;
+                                                        const isSelected = answers[currentIndex] === key;
+                                                        const isCorrect = currentQ.answer === key;
+                                                        const showAnswerState = hasAnsweredCurrent;
+                                                        let stateStyle = "border-slate-200 bg-white hover:border-cyan-300 hover:bg-cyan-50/50";
+                                                        if (showAnswerState) {
+                                                            if (isCorrect) stateStyle = "bg-emerald-50 border-emerald-500 text-emerald-800 shadow-sm";
+                                                            else if (isSelected) stateStyle = "bg-red-50 border-red-500 text-red-800 shadow-sm";
+                                                            else stateStyle = "opacity-50 border-slate-100 bg-slate-50 grayscale";
+                                                        }
+                                                        return (
+                                                            <button key={key} onClick={() => handleSelectAnswer(key)} disabled={showAnswerState} className={`group w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 option-transition relative ${stateStyle}`}>
+                                                                <span className={`w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all ${showAnswerState ? (isCorrect ? 'bg-emerald-500 text-white border-emerald-500' : isSelected ? 'bg-red-500 text-white border-red-500' : 'bg-slate-200 text-slate-400 border-slate-200') : 'bg-white text-slate-500 border-2 border-slate-200 group-hover:bg-cyan-600 group-hover:text-white group-hover:border-cyan-600'}`}>{key}</span>
+                                                                <span className="text-base font-medium leading-normal flex-1 pr-8">{label}</span>
+                                                                {showAnswerState && isCorrect && <i className="fa-solid fa-circle-check text-2xl text-emerald-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                {showAnswerState && isSelected && !isCorrect && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                            </button>
+                                                        );
+                                                    })}
+                                                </div>
+                                            </div>
+                                        ) : (
+                                            <div className="bg-red-50 text-red-600 p-8 rounded-2xl text-center border-2 border-red-200 mt-10">
+                                                <i className="fa-solid fa-triangle-exclamation text-4xl mb-3"></i>
+                                                <h3 className="text-xl font-bold">Chưa có dữ liệu câu hỏi</h3>
+                                                <p className="mt-2">Đang nạp dữ liệu. Vui lòng kiểm tra mã nguồn (index.html) xem biến <b>rawQuizData</b> đã được nạp chưa.</p>
+                                            </div>
+                                        )}
+
+                                        {questions.length > 0 && (
+                                            <div className="flex items-center justify-between gap-4 pt-4 pb-20 md:pb-4">
+                                                <button onClick={() => setCurrentIndex(p => Math.max(0, p - 1))} disabled={currentIndex === 0} className="flex-1 bg-white border border-slate-200 px-6 py-3.5 rounded-xl font-bold text-slate-500 hover:text-slate-800 disabled:opacity-0 transition-all flex items-center justify-center gap-2 uppercase tracking-wide text-xs"><i className="fa-solid fa-chevron-left text-sm"></i> <span className="hidden sm:inline">Câu trước</span></button>
+                                                <button onClick={() => setCurrentIndex(p => Math.min(questions.length - 1, p + 1))} disabled={currentIndex === questions.length - 1} className="flex-1 bg-white border border-slate-200 px-6 py-3.5 rounded-xl font-bold text-slate-800 hover:bg-slate-50 hover:border-slate-300 transition-all shadow-sm flex items-center justify-center gap-2 uppercase tracking-wide text-xs"><span className="hidden sm:inline">Câu tiếp</span> <i className="fa-solid fa-chevron-right text-sm"></i></button>
+                                            </div>
+                                        )}
+                                    </div>
+                                )}
+                            </div>
+                        </div>
+                    </main>
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
